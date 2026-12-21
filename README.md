@@ -4,7 +4,7 @@
 
 driftline lets a financial crime analyst trace unusual payments, test a change to a monitoring rule and see which cases would slip through. In the synthetic example below, the shorter queue costs **16 additional missed cases**. driftline blocks the change.
 
-[Run locally](#run-locally) · [Follow the Finchmere case](docs/DEMO.md) · [Inspect the SQL](driftline/optimisation/backtest.py) · [Check the approval policy](driftline/optimisation/policy.py)
+[Download the two-minute demo (MP4, 30.5 MB)](https://github.com/RahulGS11/driftline/releases/download/v0.3.0/driftline-demo.mp4) · [Run locally](#run-locally) · [Follow the Finchmere case](docs/DEMO.md) · [Inspect the SQL](driftline/optimisation/backtest.py) · [Check the approval policy](driftline/optimisation/policy.py)
 
 ![driftline overview showing 2,352 posted transactions, six open reviews and four high-severity alerts for Finchmere Freight](docs/images/finchmere-overview.jpg)
 
