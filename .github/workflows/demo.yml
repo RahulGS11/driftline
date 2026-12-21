@@ -1,0 +1,24 @@
+name: Publish verified demo
+on:
+  push:
+    branches: [demo-media]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Assemble and verify the final cut
+        run: |
+          cat media/part-0{0..9} > driftline-demo.mp4
+          echo "8f5275fd4ed058d30cf3f9dae6a56d096ffbf9a3fe446936eedb2dc390ac07f5  driftline-demo.mp4" | sha256sum --check
+      - name: Publish the walkthrough and verify the uploaded file
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v0.3.0 driftline-demo.mp4 --repo RahulGS11/driftline --target 3b80adc690952fb73490dee1e4d7710104af0bac --title 'driftline v0.3.0' --notes 'Download the two-minute walkthrough below. Follow six alerts from the synthetic Finchmere Freight dataset, then see how a separate labelled benchmark tests a proposed rule change before approval.'
+          gh release download v0.3.0 --repo RahulGS11/driftline --pattern driftline-demo.mp4 --dir verified
+          cmp driftline-demo.mp4 verified/driftline-demo.mp4
