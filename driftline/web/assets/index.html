@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142523">
+  <meta name="description" content="driftline transaction monitoring and rule optimisation workspace.">
+  <title>driftline · Transaction monitoring</title>
+  <link rel="icon" href="/assets/driftline-icon.webp">
+  <link rel="stylesheet" href="/assets/workspace.css">
+  <script src="/assets/workspace.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#overview" aria-label="driftline overview">
+      <img src="/assets/driftline-sidebar-wordmark.webp" alt="" width="1241" height="274">
+    </a>
+    <nav id="navigation" aria-label="Workspace"></nav>
+    <div class="local-status">
+      <img src="/assets/driftline-sidebar-icon.webp" alt="" width="34" height="34">
+      <i></i><div>Local workspace<small id="db-label">Connecting to database</small></div>
+    </div>
+  </aside>
+  <div class="shell">
+    <header class="topbar">
+      <div class="breadcrumb"><span>Workspace</span><span class="crumb-slash">/</span><b id="current-page">Overview</b></div>
+      <div class="top-actions">
+        <label class="dataset-select"><span>Dataset</span><select aria-label="Active dataset" id="dataset"></select></label>
+        <button class="button primary top-upload" data-action="open-import"><span data-icon="upload"></span>Import transactions</button>
+      </div>
+    </header>
+    <main id="main" aria-live="polite"><div class="page-loading"><i class="spinner"></i> Loading driftline…</div></main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

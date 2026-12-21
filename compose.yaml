@@ -1,0 +1,23 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_PASSWORD: synthetic-demo
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+    volumes:
+      - demo-db:/var/lib/postgresql/data
+  app:
+    build: .
+    environment:
+      DRIFTLINE_OPTIMISATION_URL: postgresql+psycopg://postgres:synthetic-demo@db:5432/postgres
+    ports:
+      - "127.0.0.1:8502:8502"
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  demo-db:

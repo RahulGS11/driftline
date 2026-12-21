@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "driftline-workbench"
+version = "0.3.0"
+description = "Local transaction monitoring and SQL rule backtesting with optional Ollama investigations"
+readme = "README.md"
+authors = [{ name = "Rahul G.S." }]
+requires-python = ">=3.12"
+dependencies = [
+  "SQLAlchemy>=2,<3",
+  "psycopg[binary]>=3.2,<4", "ollama>=0.6,<1", "pydantic>=2,<3",
+  "httpx[socks]>=0.27,<1", "openpyxl>=3.1.5,<4",
+  "fastapi>=0.115,<1", "uvicorn>=0.34,<1", "python-multipart>=0.0.18,<1",
+]
+
+[project.optional-dependencies]
+legacy = ["streamlit>=1.55,<2", "plotly>=6,<7"]
+test = ["httpx2>=2,<3", "pytest>=8,<10", "ruff>=0.11,<1", "mypy>=1.15,<2"]
+
+[tool.setuptools.packages.find]
+include = ["driftline*"]
+
+[tool.setuptools.package-data]
+"driftline.web" = ["assets/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["postgres: requires a scratch PostgreSQL instance"]

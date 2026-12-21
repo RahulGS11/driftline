@@ -1,0 +1,16 @@
+[
+  {
+    "account_id": 872,
+    "action": "reconcile_schedule",
+    "branch": "get_recipient_payment_cadence",
+    "case_id": 901,
+    "variant": "weekly"
+  },
+  {
+    "account_id": 872,
+    "action": "request_payout_documentation",
+    "branch": "get_recipient_payout_share",
+    "case_id": 902,
+    "variant": "new_in_covered_window"
+  }
+]

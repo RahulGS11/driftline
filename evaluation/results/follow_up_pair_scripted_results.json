@@ -1,0 +1,2077 @@
+{
+  "configuration": {
+    "client": "scripted",
+    "model": null,
+    "model_digest": null,
+    "prompt_version": "payout-follow-up-v3",
+    "rubric_sha256": "e3fe496891520c83ccdabba2b2772c71b6d3d23671a8d0f83e58b08c0dd09ea8"
+  },
+  "metrics": {
+    "fixed": {
+      "correct_grounded_action": {
+        "success": 2,
+        "total": 2,
+        "value": 1.0,
+        "wilson_95": [
+          0.34238022750665303,
+          1
+        ]
+      },
+      "fallback_rate": {
+        "success": 0,
+        "total": 2,
+        "value": 0.0,
+        "wilson_95": [
+          0,
+          0.6576197724933469
+        ]
+      },
+      "latency_ms_p50": 0.0,
+      "latency_ms_p95": 0,
+      "mean_tool_calls": 5.0,
+      "unnecessary_calls": 2
+    },
+    "rules_routed": {
+      "correct_grounded_action": {
+        "success": 2,
+        "total": 2,
+        "value": 1.0,
+        "wilson_95": [
+          0.34238022750665303,
+          1
+        ]
+      },
+      "fallback_rate": {
+        "success": 0,
+        "total": 2,
+        "value": 0.0,
+        "wilson_95": [
+          0,
+          0.6576197724933469
+        ]
+      },
+      "latency_ms_p50": 0.0,
+      "latency_ms_p95": 0,
+      "mean_tool_calls": 4.0,
+      "unnecessary_calls": 0
+    },
+    "scripted": {
+      "correct_grounded_action": {
+        "success": 2,
+        "total": 2,
+        "value": 1.0,
+        "wilson_95": [
+          0.34238022750665303,
+          1
+        ]
+      },
+      "fallback_rate": {
+        "success": 0,
+        "total": 2,
+        "value": 0.0,
+        "wilson_95": [
+          0,
+          0.6576197724933469
+        ]
+      },
+      "latency_ms_p50": 0.5,
+      "latency_ms_p95": 1,
+      "mean_tool_calls": 4.0,
+      "unnecessary_calls": 0
+    }
+  },
+  "runs": [
+    {
+      "case_id": 901,
+      "metrics": {
+        "calls": 5,
+        "correct": true,
+        "elapsed_ms": 0,
+        "fallback": false,
+        "unnecessary_calls": 1
+      },
+      "run": {
+        "elapsed_ms": 0,
+        "error": null,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "report": {
+          "as_of": "2026-12-11T10:45:00+08:00",
+          "case_id": 901,
+          "completion_status": "completed",
+          "evidence": {
+            "CADENCE-872": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "CADENCE-872",
+              "facts": {
+                "account_id": 872,
+                "prior_intervals_days": [
+                  7,
+                  7
+                ],
+                "weekly_cadence_observed": true
+              }
+            },
+            "MOVEMENT": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "MOVEMENT",
+              "facts": {
+                "first_hour_incoming_sgd": 30000,
+                "outgoing_share_percent": 90,
+                "second_hour_outgoing_sgd": 27000
+              }
+            },
+            "PAYMENTS": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "PAYMENTS",
+              "facts": {
+                "incoming_sgd": 30000,
+                "outgoing_sgd": 27000
+              }
+            },
+            "PAYOUT-SHARE-872": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "PAYOUT-SHARE-872",
+              "facts": {
+                "account_id": 872,
+                "outgoing_share_percent": 88.89,
+                "recipient_outgoing_sgd": 24000,
+                "total_outgoing_sgd": 27000
+              }
+            },
+            "RECIPIENT-872": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {
+                "end_inclusive": "2026-12-10T10:45:00+08:00",
+                "recipients": [
+                  {
+                    "account_id": 872,
+                    "observed_prior_payments": 3,
+                    "observed_prior_total_sgd": 63000
+                  }
+                ],
+                "start_exclusive": "2026-11-10T10:45:00+08:00",
+                "truncated": false
+              },
+              "evidence_id": "RECIPIENT-872",
+              "facts": {
+                "full_history_window_observed": true,
+                "linked_recipient_count": 2,
+                "recipient_1_account_id": 872,
+                "recipient_1_prior_payments": 3,
+                "recipient_1_prior_total_sgd": 63000,
+                "recipients_shown": 1
+              }
+            },
+            "TX-OUTGOING": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {
+                "linked_outgoing_recipient_ids": [
+                  872,
+                  241
+                ],
+                "preview": [
+                  {
+                    "receiver_account_id": 241
+                  },
+                  {
+                    "receiver_account_id": 872
+                  }
+                ]
+              },
+              "evidence_id": "TX-OUTGOING",
+              "facts": {
+                "observed_payment_count": 2,
+                "observed_payment_total_sgd": 27000
+              }
+            }
+          },
+          "evidence_queries": 0,
+          "follow_up": {
+            "account_id": 872,
+            "action": "reconcile_schedule",
+            "references": [
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "recipient_1_account_id",
+                "value": 872
+              },
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "recipient_1_prior_payments",
+                "value": 3
+              },
+              {
+                "evidence_id": "CADENCE-872",
+                "field": "weekly_cadence_observed",
+                "value": true
+              },
+              {
+                "evidence_id": "CADENCE-872",
+                "field": "prior_intervals_days",
+                "value": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "source": "checked",
+            "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+          },
+          "missing_information": [
+            "invoice_or_payment_purpose"
+          ],
+          "model_calls": [],
+          "model_turns": 0,
+          "observations": [
+            {
+              "evidence_id": "MOVEMENT",
+              "field": "first_hour_incoming_sgd",
+              "value": 30000
+            },
+            {
+              "evidence_id": "MOVEMENT",
+              "field": "second_hour_outgoing_sgd",
+              "value": 27000
+            },
+            {
+              "evidence_id": "TX-OUTGOING",
+              "field": "observed_payment_count",
+              "value": 2
+            },
+            {
+              "evidence_id": "RECIPIENT-872",
+              "field": "recipient_1_prior_payments",
+              "value": 3
+            }
+          ],
+          "planning": {
+            "prompt_version": "payout-follow-up-v3",
+            "reminder_enabled": true,
+            "reminders": [],
+            "steps": [
+              {
+                "preloaded": false,
+                "tool": "analyse_fund_movements",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_transaction_history",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_counterparty_history",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_recipient_payment_cadence",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_recipient_payout_share",
+                "turn": null
+              }
+            ],
+            "stop_reason": "fixed_pipeline"
+          },
+          "possible_explanations": [],
+          "question": "payout_follow_up",
+          "report_checks": [],
+          "suggested_checks": [
+            "invoices"
+          ]
+        },
+        "status": "completed",
+        "trace": [
+          {
+            "arguments": {},
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "MOVEMENT",
+              "facts": {
+                "first_hour_incoming_sgd": 30000,
+                "outgoing_share_percent": 90,
+                "second_hour_outgoing_sgd": 27000
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "analyse_fund_movements"
+          },
+          {
+            "arguments": {
+              "direction": "outgoing"
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {
+                "linked_outgoing_recipient_ids": [
+                  872,
+                  241
+                ],
+                "preview": [
+                  {
+                    "receiver_account_id": 241
+                  },
+                  {
+                    "receiver_account_id": 872
+                  }
+                ]
+              },
+              "evidence_id": "TX-OUTGOING",
+              "facts": {
+                "observed_payment_count": 2,
+                "observed_payment_total_sgd": 27000
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "get_transaction_history"
+          },
+          {
+            "arguments": {
+              "account_id": 872
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {
+                "end_inclusive": "2026-12-10T10:45:00+08:00",
+                "recipients": [
+                  {
+                    "account_id": 872,
+                    "observed_prior_payments": 3,
+                    "observed_prior_total_sgd": 63000
+                  }
+                ],
+                "start_exclusive": "2026-11-10T10:45:00+08:00",
+                "truncated": false
+              },
+              "evidence_id": "RECIPIENT-872",
+              "facts": {
+                "full_history_window_observed": true,
+                "linked_recipient_count": 2,
+                "recipient_1_account_id": 872,
+                "recipient_1_prior_payments": 3,
+                "recipient_1_prior_total_sgd": 63000,
+                "recipients_shown": 1
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "get_counterparty_history"
+          },
+          {
+            "arguments": {
+              "account_id": 872
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "CADENCE-872",
+              "facts": {
+                "account_id": 872,
+                "prior_intervals_days": [
+                  7,
+                  7
+                ],
+                "weekly_cadence_observed": true
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "get_recipient_payment_cadence"
+          },
+          {
+            "arguments": {
+              "account_id": 872
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "PAYOUT-SHARE-872",
+              "facts": {
+                "account_id": 872,
+                "outgoing_share_percent": 88.89,
+                "recipient_outgoing_sgd": 24000,
+                "total_outgoing_sgd": 27000
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "get_recipient_payout_share"
+          }
+        ]
+      },
+      "workflow": "fixed"
+    },
+    {
+      "case_id": 901,
+      "metrics": {
+        "calls": 4,
+        "correct": true,
+        "elapsed_ms": 1,
+        "fallback": false,
+        "unnecessary_calls": 0
+      },
+      "run": {
+        "elapsed_ms": 1,
+        "error": null,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "report": {
+          "as_of": "2026-12-11T10:45:00+08:00",
+          "case_id": 901,
+          "completion_status": "completed",
+          "evidence": {
+            "CADENCE-872": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "CADENCE-872",
+              "facts": {
+                "account_id": 872,
+                "prior_intervals_days": [
+                  7,
+                  7
+                ],
+                "weekly_cadence_observed": true
+              }
+            },
+            "MOVEMENT": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "MOVEMENT",
+              "facts": {
+                "first_hour_incoming_sgd": 30000,
+                "outgoing_share_percent": 90,
+                "second_hour_outgoing_sgd": 27000
+              }
+            },
+            "PAYMENTS": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "PAYMENTS",
+              "facts": {
+                "incoming_sgd": 30000,
+                "outgoing_sgd": 27000
+              }
+            },
+            "RECIPIENT-872": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {
+                "end_inclusive": "2026-12-10T10:45:00+08:00",
+                "recipients": [
+                  {
+                    "account_id": 872,
+                    "observed_prior_payments": 3,
+                    "observed_prior_total_sgd": 63000
+                  }
+                ],
+                "start_exclusive": "2026-11-10T10:45:00+08:00",
+                "truncated": false
+              },
+              "evidence_id": "RECIPIENT-872",
+              "facts": {
+                "full_history_window_observed": true,
+                "linked_recipient_count": 2,
+                "recipient_1_account_id": 872,
+                "recipient_1_prior_payments": 3,
+                "recipient_1_prior_total_sgd": 63000,
+                "recipients_shown": 1
+              }
+            },
+            "TX-OUTGOING": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {
+                "linked_outgoing_recipient_ids": [
+                  872,
+                  241
+                ],
+                "preview": [
+                  {
+                    "receiver_account_id": 241
+                  },
+                  {
+                    "receiver_account_id": 872
+                  }
+                ]
+              },
+              "evidence_id": "TX-OUTGOING",
+              "facts": {
+                "observed_payment_count": 2,
+                "observed_payment_total_sgd": 27000
+              }
+            }
+          },
+          "evidence_queries": 0,
+          "follow_up": {
+            "account_id": 872,
+            "action": "reconcile_schedule",
+            "references": [
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "recipient_1_account_id",
+                "value": 872
+              },
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "recipient_1_prior_payments",
+                "value": 3
+              },
+              {
+                "evidence_id": "CADENCE-872",
+                "field": "weekly_cadence_observed",
+                "value": true
+              },
+              {
+                "evidence_id": "CADENCE-872",
+                "field": "prior_intervals_days",
+                "value": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "source": "checked",
+            "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+          },
+          "missing_information": [
+            "invoice_or_payment_purpose"
+          ],
+          "model_calls": [
+            {
+              "elapsed_ms": 0,
+              "input_tokens": 0,
+              "model_load_ns": null,
+              "output_tokens": 0,
+              "phase": "tool_selection",
+              "status": "completed",
+              "stop": "stop",
+              "tool_requests": 1
+            },
+            {
+              "elapsed_ms": 0,
+              "input_tokens": 0,
+              "model_load_ns": null,
+              "output_tokens": 0,
+              "phase": "tool_selection",
+              "status": "completed",
+              "stop": "stop",
+              "tool_requests": 1
+            },
+            {
+              "elapsed_ms": 0,
+              "input_tokens": 0,
+              "model_load_ns": null,
+              "output_tokens": 0,
+              "phase": "tool_selection",
+              "status": "completed",
+              "stop": "stop",
+              "tool_requests": 1
+            }
+          ],
+          "model_turns": 3,
+          "observations": [
+            {
+              "evidence_id": "MOVEMENT",
+              "field": "first_hour_incoming_sgd",
+              "value": 30000
+            },
+            {
+              "evidence_id": "MOVEMENT",
+              "field": "second_hour_outgoing_sgd",
+              "value": 27000
+            },
+            {
+              "evidence_id": "TX-OUTGOING",
+              "field": "observed_payment_count",
+              "value": 2
+            },
+            {
+              "evidence_id": "RECIPIENT-872",
+              "field": "recipient_1_prior_payments",
+              "value": 3
+            }
+          ],
+          "planning": {
+            "prompt_version": "payout-follow-up-v3",
+            "reminder_enabled": true,
+            "reminders": [],
+            "steps": [
+              {
+                "preloaded": true,
+                "tool": "analyse_fund_movements",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_transaction_history",
+                "turn": 1
+              },
+              {
+                "preloaded": false,
+                "tool": "get_counterparty_history",
+                "turn": 2
+              },
+              {
+                "preloaded": false,
+                "tool": "get_recipient_payment_cadence",
+                "turn": 3
+              }
+            ],
+            "stop_reason": "evidence_ready"
+          },
+          "possible_explanations": [],
+          "question": "payout_follow_up",
+          "report_checks": [],
+          "suggested_checks": [
+            "invoices"
+          ]
+        },
+        "status": "completed",
+        "trace": [
+          {
+            "arguments": {},
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "MOVEMENT",
+              "facts": {
+                "first_hour_incoming_sgd": 30000,
+                "outgoing_share_percent": 90,
+                "second_hour_outgoing_sgd": 27000
+              }
+            },
+            "planning_turn": null,
+            "preloaded": true,
+            "status": "completed",
+            "tool_name": "analyse_fund_movements"
+          },
+          {
+            "arguments": {
+              "direction": "outgoing"
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {
+                "linked_outgoing_recipient_ids": [
+                  872,
+                  241
+                ],
+                "preview": [
+                  {
+                    "receiver_account_id": 241
+                  },
+                  {
+                    "receiver_account_id": 872
+                  }
+                ]
+              },
+              "evidence_id": "TX-OUTGOING",
+              "facts": {
+                "observed_payment_count": 2,
+                "observed_payment_total_sgd": 27000
+              }
+            },
+            "planning_turn": 1,
+            "status": "completed",
+            "tool_name": "get_transaction_history"
+          },
+          {
+            "arguments": {
+              "account_id": 872
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {
+                "end_inclusive": "2026-12-10T10:45:00+08:00",
+                "recipients": [
+                  {
+                    "account_id": 872,
+                    "observed_prior_payments": 3,
+                    "observed_prior_total_sgd": 63000
+                  }
+                ],
+                "start_exclusive": "2026-11-10T10:45:00+08:00",
+                "truncated": false
+              },
+              "evidence_id": "RECIPIENT-872",
+              "facts": {
+                "full_history_window_observed": true,
+                "linked_recipient_count": 2,
+                "recipient_1_account_id": 872,
+                "recipient_1_prior_payments": 3,
+                "recipient_1_prior_total_sgd": 63000,
+                "recipients_shown": 1
+              }
+            },
+            "planning_turn": 2,
+            "status": "completed",
+            "tool_name": "get_counterparty_history"
+          },
+          {
+            "arguments": {
+              "account_id": 872
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "CADENCE-872",
+              "facts": {
+                "account_id": 872,
+                "prior_intervals_days": [
+                  7,
+                  7
+                ],
+                "weekly_cadence_observed": true
+              }
+            },
+            "planning_turn": 3,
+            "status": "completed",
+            "tool_name": "get_recipient_payment_cadence"
+          }
+        ]
+      },
+      "workflow": "scripted"
+    },
+    {
+      "case_id": 901,
+      "metrics": {
+        "calls": 4,
+        "correct": true,
+        "elapsed_ms": 0,
+        "fallback": false,
+        "unnecessary_calls": 0
+      },
+      "run": {
+        "elapsed_ms": 0,
+        "error": null,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "report": {
+          "as_of": "2026-12-11T10:45:00+08:00",
+          "case_id": 901,
+          "completion_status": "completed",
+          "evidence": {
+            "CADENCE-872": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "CADENCE-872",
+              "facts": {
+                "account_id": 872,
+                "prior_intervals_days": [
+                  7,
+                  7
+                ],
+                "weekly_cadence_observed": true
+              }
+            },
+            "MOVEMENT": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "MOVEMENT",
+              "facts": {
+                "first_hour_incoming_sgd": 30000,
+                "outgoing_share_percent": 90,
+                "second_hour_outgoing_sgd": 27000
+              }
+            },
+            "PAYMENTS": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "PAYMENTS",
+              "facts": {
+                "incoming_sgd": 30000,
+                "outgoing_sgd": 27000
+              }
+            },
+            "RECIPIENT-872": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {
+                "end_inclusive": "2026-12-10T10:45:00+08:00",
+                "recipients": [
+                  {
+                    "account_id": 872,
+                    "observed_prior_payments": 3,
+                    "observed_prior_total_sgd": 63000
+                  }
+                ],
+                "start_exclusive": "2026-11-10T10:45:00+08:00",
+                "truncated": false
+              },
+              "evidence_id": "RECIPIENT-872",
+              "facts": {
+                "full_history_window_observed": true,
+                "linked_recipient_count": 2,
+                "recipient_1_account_id": 872,
+                "recipient_1_prior_payments": 3,
+                "recipient_1_prior_total_sgd": 63000,
+                "recipients_shown": 1
+              }
+            },
+            "TX-OUTGOING": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {
+                "linked_outgoing_recipient_ids": [
+                  872,
+                  241
+                ],
+                "preview": [
+                  {
+                    "receiver_account_id": 241
+                  },
+                  {
+                    "receiver_account_id": 872
+                  }
+                ]
+              },
+              "evidence_id": "TX-OUTGOING",
+              "facts": {
+                "observed_payment_count": 2,
+                "observed_payment_total_sgd": 27000
+              }
+            }
+          },
+          "evidence_queries": 0,
+          "follow_up": {
+            "account_id": 872,
+            "action": "reconcile_schedule",
+            "references": [
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "recipient_1_account_id",
+                "value": 872
+              },
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "recipient_1_prior_payments",
+                "value": 3
+              },
+              {
+                "evidence_id": "CADENCE-872",
+                "field": "weekly_cadence_observed",
+                "value": true
+              },
+              {
+                "evidence_id": "CADENCE-872",
+                "field": "prior_intervals_days",
+                "value": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "source": "checked",
+            "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+          },
+          "missing_information": [
+            "invoice_or_payment_purpose"
+          ],
+          "model_calls": [],
+          "model_turns": 0,
+          "observations": [
+            {
+              "evidence_id": "MOVEMENT",
+              "field": "first_hour_incoming_sgd",
+              "value": 30000
+            },
+            {
+              "evidence_id": "MOVEMENT",
+              "field": "second_hour_outgoing_sgd",
+              "value": 27000
+            },
+            {
+              "evidence_id": "TX-OUTGOING",
+              "field": "observed_payment_count",
+              "value": 2
+            },
+            {
+              "evidence_id": "RECIPIENT-872",
+              "field": "recipient_1_prior_payments",
+              "value": 3
+            }
+          ],
+          "planning": {
+            "prompt_version": "payout-follow-up-v3",
+            "reminder_enabled": true,
+            "reminders": [],
+            "steps": [
+              {
+                "preloaded": false,
+                "tool": "analyse_fund_movements",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_transaction_history",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_counterparty_history",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_recipient_payment_cadence",
+                "turn": null
+              }
+            ],
+            "stop_reason": "fixed_pipeline"
+          },
+          "possible_explanations": [],
+          "question": "payout_follow_up",
+          "report_checks": [],
+          "suggested_checks": [
+            "invoices"
+          ]
+        },
+        "status": "completed",
+        "trace": [
+          {
+            "arguments": {},
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "MOVEMENT",
+              "facts": {
+                "first_hour_incoming_sgd": 30000,
+                "outgoing_share_percent": 90,
+                "second_hour_outgoing_sgd": 27000
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "analyse_fund_movements"
+          },
+          {
+            "arguments": {
+              "direction": "outgoing"
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {
+                "linked_outgoing_recipient_ids": [
+                  872,
+                  241
+                ],
+                "preview": [
+                  {
+                    "receiver_account_id": 241
+                  },
+                  {
+                    "receiver_account_id": 872
+                  }
+                ]
+              },
+              "evidence_id": "TX-OUTGOING",
+              "facts": {
+                "observed_payment_count": 2,
+                "observed_payment_total_sgd": 27000
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "get_transaction_history"
+          },
+          {
+            "arguments": {
+              "account_id": 872
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {
+                "end_inclusive": "2026-12-10T10:45:00+08:00",
+                "recipients": [
+                  {
+                    "account_id": 872,
+                    "observed_prior_payments": 3,
+                    "observed_prior_total_sgd": 63000
+                  }
+                ],
+                "start_exclusive": "2026-11-10T10:45:00+08:00",
+                "truncated": false
+              },
+              "evidence_id": "RECIPIENT-872",
+              "facts": {
+                "full_history_window_observed": true,
+                "linked_recipient_count": 2,
+                "recipient_1_account_id": 872,
+                "recipient_1_prior_payments": 3,
+                "recipient_1_prior_total_sgd": 63000,
+                "recipients_shown": 1
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "get_counterparty_history"
+          },
+          {
+            "arguments": {
+              "account_id": 872
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 901,
+              "details": {},
+              "evidence_id": "CADENCE-872",
+              "facts": {
+                "account_id": 872,
+                "prior_intervals_days": [
+                  7,
+                  7
+                ],
+                "weekly_cadence_observed": true
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "get_recipient_payment_cadence"
+          }
+        ]
+      },
+      "workflow": "rules_routed"
+    },
+    {
+      "case_id": 902,
+      "metrics": {
+        "calls": 5,
+        "correct": true,
+        "elapsed_ms": 0,
+        "fallback": false,
+        "unnecessary_calls": 1
+      },
+      "run": {
+        "elapsed_ms": 0,
+        "error": null,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "report": {
+          "as_of": "2026-12-11T10:45:00+08:00",
+          "case_id": 902,
+          "completion_status": "completed",
+          "evidence": {
+            "CADENCE-872": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "CADENCE-872",
+              "facts": {
+                "account_id": 872,
+                "prior_intervals_days": [],
+                "weekly_cadence_observed": false
+              }
+            },
+            "MOVEMENT": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "MOVEMENT",
+              "facts": {
+                "first_hour_incoming_sgd": 30000,
+                "outgoing_share_percent": 90,
+                "second_hour_outgoing_sgd": 27000
+              }
+            },
+            "PAYMENTS": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "PAYMENTS",
+              "facts": {
+                "incoming_sgd": 30000,
+                "outgoing_sgd": 27000
+              }
+            },
+            "PAYOUT-SHARE-872": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "PAYOUT-SHARE-872",
+              "facts": {
+                "account_id": 872,
+                "outgoing_share_percent": 88.89,
+                "recipient_outgoing_sgd": 24000,
+                "total_outgoing_sgd": 27000
+              }
+            },
+            "RECIPIENT-872": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {
+                "end_inclusive": "2026-12-10T10:45:00+08:00",
+                "recipients": [
+                  {
+                    "account_id": 872,
+                    "observed_prior_payments": 0,
+                    "observed_prior_total_sgd": 0
+                  }
+                ],
+                "start_exclusive": "2026-11-10T10:45:00+08:00",
+                "truncated": false
+              },
+              "evidence_id": "RECIPIENT-872",
+              "facts": {
+                "full_history_window_observed": true,
+                "linked_recipient_count": 2,
+                "recipient_1_account_id": 872,
+                "recipient_1_prior_payments": 0,
+                "recipient_1_prior_total_sgd": 0,
+                "recipients_shown": 1
+              }
+            },
+            "TX-OUTGOING": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {
+                "linked_outgoing_recipient_ids": [
+                  872,
+                  241
+                ],
+                "preview": [
+                  {
+                    "receiver_account_id": 241
+                  },
+                  {
+                    "receiver_account_id": 872
+                  }
+                ]
+              },
+              "evidence_id": "TX-OUTGOING",
+              "facts": {
+                "observed_payment_count": 2,
+                "observed_payment_total_sgd": 27000
+              }
+            }
+          },
+          "evidence_queries": 0,
+          "follow_up": {
+            "account_id": 872,
+            "action": "request_payout_documentation",
+            "references": [
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "recipient_1_account_id",
+                "value": 872
+              },
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "recipient_1_prior_payments",
+                "value": 0
+              },
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "full_history_window_observed",
+                "value": true
+              },
+              {
+                "evidence_id": "PAYOUT-SHARE-872",
+                "field": "recipient_outgoing_sgd",
+                "value": 24000
+              },
+              {
+                "evidence_id": "PAYOUT-SHARE-872",
+                "field": "outgoing_share_percent",
+                "value": 88.89
+              }
+            ],
+            "source": "checked",
+            "text": "Request the invoice or settlement record for the payout to this recipient."
+          },
+          "missing_information": [
+            "invoice_or_payment_purpose"
+          ],
+          "model_calls": [],
+          "model_turns": 0,
+          "observations": [
+            {
+              "evidence_id": "MOVEMENT",
+              "field": "first_hour_incoming_sgd",
+              "value": 30000
+            },
+            {
+              "evidence_id": "MOVEMENT",
+              "field": "second_hour_outgoing_sgd",
+              "value": 27000
+            },
+            {
+              "evidence_id": "TX-OUTGOING",
+              "field": "observed_payment_count",
+              "value": 2
+            },
+            {
+              "evidence_id": "RECIPIENT-872",
+              "field": "recipient_1_prior_payments",
+              "value": 0
+            }
+          ],
+          "planning": {
+            "prompt_version": "payout-follow-up-v3",
+            "reminder_enabled": true,
+            "reminders": [],
+            "steps": [
+              {
+                "preloaded": false,
+                "tool": "analyse_fund_movements",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_transaction_history",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_counterparty_history",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_recipient_payment_cadence",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_recipient_payout_share",
+                "turn": null
+              }
+            ],
+            "stop_reason": "fixed_pipeline"
+          },
+          "possible_explanations": [],
+          "question": "payout_follow_up",
+          "report_checks": [],
+          "suggested_checks": [
+            "invoices"
+          ]
+        },
+        "status": "completed",
+        "trace": [
+          {
+            "arguments": {},
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "MOVEMENT",
+              "facts": {
+                "first_hour_incoming_sgd": 30000,
+                "outgoing_share_percent": 90,
+                "second_hour_outgoing_sgd": 27000
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "analyse_fund_movements"
+          },
+          {
+            "arguments": {
+              "direction": "outgoing"
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {
+                "linked_outgoing_recipient_ids": [
+                  872,
+                  241
+                ],
+                "preview": [
+                  {
+                    "receiver_account_id": 241
+                  },
+                  {
+                    "receiver_account_id": 872
+                  }
+                ]
+              },
+              "evidence_id": "TX-OUTGOING",
+              "facts": {
+                "observed_payment_count": 2,
+                "observed_payment_total_sgd": 27000
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "get_transaction_history"
+          },
+          {
+            "arguments": {
+              "account_id": 872
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {
+                "end_inclusive": "2026-12-10T10:45:00+08:00",
+                "recipients": [
+                  {
+                    "account_id": 872,
+                    "observed_prior_payments": 0,
+                    "observed_prior_total_sgd": 0
+                  }
+                ],
+                "start_exclusive": "2026-11-10T10:45:00+08:00",
+                "truncated": false
+              },
+              "evidence_id": "RECIPIENT-872",
+              "facts": {
+                "full_history_window_observed": true,
+                "linked_recipient_count": 2,
+                "recipient_1_account_id": 872,
+                "recipient_1_prior_payments": 0,
+                "recipient_1_prior_total_sgd": 0,
+                "recipients_shown": 1
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "get_counterparty_history"
+          },
+          {
+            "arguments": {
+              "account_id": 872
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "CADENCE-872",
+              "facts": {
+                "account_id": 872,
+                "prior_intervals_days": [],
+                "weekly_cadence_observed": false
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "get_recipient_payment_cadence"
+          },
+          {
+            "arguments": {
+              "account_id": 872
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "PAYOUT-SHARE-872",
+              "facts": {
+                "account_id": 872,
+                "outgoing_share_percent": 88.89,
+                "recipient_outgoing_sgd": 24000,
+                "total_outgoing_sgd": 27000
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "get_recipient_payout_share"
+          }
+        ]
+      },
+      "workflow": "fixed"
+    },
+    {
+      "case_id": 902,
+      "metrics": {
+        "calls": 4,
+        "correct": true,
+        "elapsed_ms": 0,
+        "fallback": false,
+        "unnecessary_calls": 0
+      },
+      "run": {
+        "elapsed_ms": 0,
+        "error": null,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "report": {
+          "as_of": "2026-12-11T10:45:00+08:00",
+          "case_id": 902,
+          "completion_status": "completed",
+          "evidence": {
+            "MOVEMENT": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "MOVEMENT",
+              "facts": {
+                "first_hour_incoming_sgd": 30000,
+                "outgoing_share_percent": 90,
+                "second_hour_outgoing_sgd": 27000
+              }
+            },
+            "PAYMENTS": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "PAYMENTS",
+              "facts": {
+                "incoming_sgd": 30000,
+                "outgoing_sgd": 27000
+              }
+            },
+            "PAYOUT-SHARE-872": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "PAYOUT-SHARE-872",
+              "facts": {
+                "account_id": 872,
+                "outgoing_share_percent": 88.89,
+                "recipient_outgoing_sgd": 24000,
+                "total_outgoing_sgd": 27000
+              }
+            },
+            "RECIPIENT-872": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {
+                "end_inclusive": "2026-12-10T10:45:00+08:00",
+                "recipients": [
+                  {
+                    "account_id": 872,
+                    "observed_prior_payments": 0,
+                    "observed_prior_total_sgd": 0
+                  }
+                ],
+                "start_exclusive": "2026-11-10T10:45:00+08:00",
+                "truncated": false
+              },
+              "evidence_id": "RECIPIENT-872",
+              "facts": {
+                "full_history_window_observed": true,
+                "linked_recipient_count": 2,
+                "recipient_1_account_id": 872,
+                "recipient_1_prior_payments": 0,
+                "recipient_1_prior_total_sgd": 0,
+                "recipients_shown": 1
+              }
+            },
+            "TX-OUTGOING": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {
+                "linked_outgoing_recipient_ids": [
+                  872,
+                  241
+                ],
+                "preview": [
+                  {
+                    "receiver_account_id": 241
+                  },
+                  {
+                    "receiver_account_id": 872
+                  }
+                ]
+              },
+              "evidence_id": "TX-OUTGOING",
+              "facts": {
+                "observed_payment_count": 2,
+                "observed_payment_total_sgd": 27000
+              }
+            }
+          },
+          "evidence_queries": 0,
+          "follow_up": {
+            "account_id": 872,
+            "action": "request_payout_documentation",
+            "references": [
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "recipient_1_account_id",
+                "value": 872
+              },
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "recipient_1_prior_payments",
+                "value": 0
+              },
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "full_history_window_observed",
+                "value": true
+              },
+              {
+                "evidence_id": "PAYOUT-SHARE-872",
+                "field": "recipient_outgoing_sgd",
+                "value": 24000
+              },
+              {
+                "evidence_id": "PAYOUT-SHARE-872",
+                "field": "outgoing_share_percent",
+                "value": 88.89
+              }
+            ],
+            "source": "checked",
+            "text": "Request the invoice or settlement record for the payout to this recipient."
+          },
+          "missing_information": [
+            "invoice_or_payment_purpose"
+          ],
+          "model_calls": [
+            {
+              "elapsed_ms": 0,
+              "input_tokens": 0,
+              "model_load_ns": null,
+              "output_tokens": 0,
+              "phase": "tool_selection",
+              "status": "completed",
+              "stop": "stop",
+              "tool_requests": 1
+            },
+            {
+              "elapsed_ms": 0,
+              "input_tokens": 0,
+              "model_load_ns": null,
+              "output_tokens": 0,
+              "phase": "tool_selection",
+              "status": "completed",
+              "stop": "stop",
+              "tool_requests": 1
+            },
+            {
+              "elapsed_ms": 0,
+              "input_tokens": 0,
+              "model_load_ns": null,
+              "output_tokens": 0,
+              "phase": "tool_selection",
+              "status": "completed",
+              "stop": "stop",
+              "tool_requests": 1
+            }
+          ],
+          "model_turns": 3,
+          "observations": [
+            {
+              "evidence_id": "MOVEMENT",
+              "field": "first_hour_incoming_sgd",
+              "value": 30000
+            },
+            {
+              "evidence_id": "MOVEMENT",
+              "field": "second_hour_outgoing_sgd",
+              "value": 27000
+            },
+            {
+              "evidence_id": "TX-OUTGOING",
+              "field": "observed_payment_count",
+              "value": 2
+            },
+            {
+              "evidence_id": "RECIPIENT-872",
+              "field": "recipient_1_prior_payments",
+              "value": 0
+            }
+          ],
+          "planning": {
+            "prompt_version": "payout-follow-up-v3",
+            "reminder_enabled": true,
+            "reminders": [],
+            "steps": [
+              {
+                "preloaded": true,
+                "tool": "analyse_fund_movements",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_transaction_history",
+                "turn": 1
+              },
+              {
+                "preloaded": false,
+                "tool": "get_counterparty_history",
+                "turn": 2
+              },
+              {
+                "preloaded": false,
+                "tool": "get_recipient_payout_share",
+                "turn": 3
+              }
+            ],
+            "stop_reason": "evidence_ready"
+          },
+          "possible_explanations": [],
+          "question": "payout_follow_up",
+          "report_checks": [],
+          "suggested_checks": [
+            "invoices"
+          ]
+        },
+        "status": "completed",
+        "trace": [
+          {
+            "arguments": {},
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "MOVEMENT",
+              "facts": {
+                "first_hour_incoming_sgd": 30000,
+                "outgoing_share_percent": 90,
+                "second_hour_outgoing_sgd": 27000
+              }
+            },
+            "planning_turn": null,
+            "preloaded": true,
+            "status": "completed",
+            "tool_name": "analyse_fund_movements"
+          },
+          {
+            "arguments": {
+              "direction": "outgoing"
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {
+                "linked_outgoing_recipient_ids": [
+                  872,
+                  241
+                ],
+                "preview": [
+                  {
+                    "receiver_account_id": 241
+                  },
+                  {
+                    "receiver_account_id": 872
+                  }
+                ]
+              },
+              "evidence_id": "TX-OUTGOING",
+              "facts": {
+                "observed_payment_count": 2,
+                "observed_payment_total_sgd": 27000
+              }
+            },
+            "planning_turn": 1,
+            "status": "completed",
+            "tool_name": "get_transaction_history"
+          },
+          {
+            "arguments": {
+              "account_id": 872
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {
+                "end_inclusive": "2026-12-10T10:45:00+08:00",
+                "recipients": [
+                  {
+                    "account_id": 872,
+                    "observed_prior_payments": 0,
+                    "observed_prior_total_sgd": 0
+                  }
+                ],
+                "start_exclusive": "2026-11-10T10:45:00+08:00",
+                "truncated": false
+              },
+              "evidence_id": "RECIPIENT-872",
+              "facts": {
+                "full_history_window_observed": true,
+                "linked_recipient_count": 2,
+                "recipient_1_account_id": 872,
+                "recipient_1_prior_payments": 0,
+                "recipient_1_prior_total_sgd": 0,
+                "recipients_shown": 1
+              }
+            },
+            "planning_turn": 2,
+            "status": "completed",
+            "tool_name": "get_counterparty_history"
+          },
+          {
+            "arguments": {
+              "account_id": 872
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "PAYOUT-SHARE-872",
+              "facts": {
+                "account_id": 872,
+                "outgoing_share_percent": 88.89,
+                "recipient_outgoing_sgd": 24000,
+                "total_outgoing_sgd": 27000
+              }
+            },
+            "planning_turn": 3,
+            "status": "completed",
+            "tool_name": "get_recipient_payout_share"
+          }
+        ]
+      },
+      "workflow": "scripted"
+    },
+    {
+      "case_id": 902,
+      "metrics": {
+        "calls": 4,
+        "correct": true,
+        "elapsed_ms": 0,
+        "fallback": false,
+        "unnecessary_calls": 0
+      },
+      "run": {
+        "elapsed_ms": 0,
+        "error": null,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "report": {
+          "as_of": "2026-12-11T10:45:00+08:00",
+          "case_id": 902,
+          "completion_status": "completed",
+          "evidence": {
+            "MOVEMENT": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "MOVEMENT",
+              "facts": {
+                "first_hour_incoming_sgd": 30000,
+                "outgoing_share_percent": 90,
+                "second_hour_outgoing_sgd": 27000
+              }
+            },
+            "PAYMENTS": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "PAYMENTS",
+              "facts": {
+                "incoming_sgd": 30000,
+                "outgoing_sgd": 27000
+              }
+            },
+            "PAYOUT-SHARE-872": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "PAYOUT-SHARE-872",
+              "facts": {
+                "account_id": 872,
+                "outgoing_share_percent": 88.89,
+                "recipient_outgoing_sgd": 24000,
+                "total_outgoing_sgd": 27000
+              }
+            },
+            "RECIPIENT-872": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {
+                "end_inclusive": "2026-12-10T10:45:00+08:00",
+                "recipients": [
+                  {
+                    "account_id": 872,
+                    "observed_prior_payments": 0,
+                    "observed_prior_total_sgd": 0
+                  }
+                ],
+                "start_exclusive": "2026-11-10T10:45:00+08:00",
+                "truncated": false
+              },
+              "evidence_id": "RECIPIENT-872",
+              "facts": {
+                "full_history_window_observed": true,
+                "linked_recipient_count": 2,
+                "recipient_1_account_id": 872,
+                "recipient_1_prior_payments": 0,
+                "recipient_1_prior_total_sgd": 0,
+                "recipients_shown": 1
+              }
+            },
+            "TX-OUTGOING": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {
+                "linked_outgoing_recipient_ids": [
+                  872,
+                  241
+                ],
+                "preview": [
+                  {
+                    "receiver_account_id": 241
+                  },
+                  {
+                    "receiver_account_id": 872
+                  }
+                ]
+              },
+              "evidence_id": "TX-OUTGOING",
+              "facts": {
+                "observed_payment_count": 2,
+                "observed_payment_total_sgd": 27000
+              }
+            }
+          },
+          "evidence_queries": 0,
+          "follow_up": {
+            "account_id": 872,
+            "action": "request_payout_documentation",
+            "references": [
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "recipient_1_account_id",
+                "value": 872
+              },
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "recipient_1_prior_payments",
+                "value": 0
+              },
+              {
+                "evidence_id": "RECIPIENT-872",
+                "field": "full_history_window_observed",
+                "value": true
+              },
+              {
+                "evidence_id": "PAYOUT-SHARE-872",
+                "field": "recipient_outgoing_sgd",
+                "value": 24000
+              },
+              {
+                "evidence_id": "PAYOUT-SHARE-872",
+                "field": "outgoing_share_percent",
+                "value": 88.89
+              }
+            ],
+            "source": "checked",
+            "text": "Request the invoice or settlement record for the payout to this recipient."
+          },
+          "missing_information": [
+            "invoice_or_payment_purpose"
+          ],
+          "model_calls": [],
+          "model_turns": 0,
+          "observations": [
+            {
+              "evidence_id": "MOVEMENT",
+              "field": "first_hour_incoming_sgd",
+              "value": 30000
+            },
+            {
+              "evidence_id": "MOVEMENT",
+              "field": "second_hour_outgoing_sgd",
+              "value": 27000
+            },
+            {
+              "evidence_id": "TX-OUTGOING",
+              "field": "observed_payment_count",
+              "value": 2
+            },
+            {
+              "evidence_id": "RECIPIENT-872",
+              "field": "recipient_1_prior_payments",
+              "value": 0
+            }
+          ],
+          "planning": {
+            "prompt_version": "payout-follow-up-v3",
+            "reminder_enabled": true,
+            "reminders": [],
+            "steps": [
+              {
+                "preloaded": false,
+                "tool": "analyse_fund_movements",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_transaction_history",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_counterparty_history",
+                "turn": null
+              },
+              {
+                "preloaded": false,
+                "tool": "get_recipient_payout_share",
+                "turn": null
+              }
+            ],
+            "stop_reason": "fixed_pipeline"
+          },
+          "possible_explanations": [],
+          "question": "payout_follow_up",
+          "report_checks": [],
+          "suggested_checks": [
+            "invoices"
+          ]
+        },
+        "status": "completed",
+        "trace": [
+          {
+            "arguments": {},
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "MOVEMENT",
+              "facts": {
+                "first_hour_incoming_sgd": 30000,
+                "outgoing_share_percent": 90,
+                "second_hour_outgoing_sgd": 27000
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "analyse_fund_movements"
+          },
+          {
+            "arguments": {
+              "direction": "outgoing"
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {
+                "linked_outgoing_recipient_ids": [
+                  872,
+                  241
+                ],
+                "preview": [
+                  {
+                    "receiver_account_id": 241
+                  },
+                  {
+                    "receiver_account_id": 872
+                  }
+                ]
+              },
+              "evidence_id": "TX-OUTGOING",
+              "facts": {
+                "observed_payment_count": 2,
+                "observed_payment_total_sgd": 27000
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "get_transaction_history"
+          },
+          {
+            "arguments": {
+              "account_id": 872
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {
+                "end_inclusive": "2026-12-10T10:45:00+08:00",
+                "recipients": [
+                  {
+                    "account_id": 872,
+                    "observed_prior_payments": 0,
+                    "observed_prior_total_sgd": 0
+                  }
+                ],
+                "start_exclusive": "2026-11-10T10:45:00+08:00",
+                "truncated": false
+              },
+              "evidence_id": "RECIPIENT-872",
+              "facts": {
+                "full_history_window_observed": true,
+                "linked_recipient_count": 2,
+                "recipient_1_account_id": 872,
+                "recipient_1_prior_payments": 0,
+                "recipient_1_prior_total_sgd": 0,
+                "recipients_shown": 1
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "get_counterparty_history"
+          },
+          {
+            "arguments": {
+              "account_id": 872
+            },
+            "elapsed_ms": 0,
+            "evidence": {
+              "as_of": "2026-12-11T10:45:00+08:00",
+              "case_id": 902,
+              "details": {},
+              "evidence_id": "PAYOUT-SHARE-872",
+              "facts": {
+                "account_id": 872,
+                "outgoing_share_percent": 88.89,
+                "recipient_outgoing_sgd": 24000,
+                "total_outgoing_sgd": 27000
+              }
+            },
+            "planning_turn": null,
+            "status": "completed",
+            "tool_name": "get_recipient_payout_share"
+          }
+        ]
+      },
+      "workflow": "rules_routed"
+    }
+  ]
+}

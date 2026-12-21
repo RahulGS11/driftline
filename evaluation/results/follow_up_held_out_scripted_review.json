@@ -1,0 +1,1466 @@
+[
+  {
+    "account_id": 804,
+    "action": "request_payout_documentation",
+    "case_id": 1005,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-804",
+        "field": "recipient_1_account_id",
+        "value": 804
+      },
+      {
+        "evidence_id": "RECIPIENT-804",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-804",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-804",
+        "field": "recipient_outgoing_sgd",
+        "value": 20589
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-804",
+        "field": "outgoing_share_percent",
+        "value": 76.26
+      }
+    ],
+    "review_id": "review-001",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  },
+  {
+    "account_id": 508,
+    "action": "obtain_history",
+    "case_id": 1015,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-508",
+        "field": "recipient_1_account_id",
+        "value": 508
+      },
+      {
+        "evidence_id": "RECIPIENT-508",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-508",
+        "field": "full_history_window_observed",
+        "value": false
+      }
+    ],
+    "review_id": "review-002",
+    "text": "Obtain the missing payment history before interpreting the recipient\u2019s prior activity."
+  },
+  {
+    "account_id": 997,
+    "action": "review_prior_payments",
+    "case_id": 1010,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-997",
+        "field": "recipient_1_account_id",
+        "value": 997
+      },
+      {
+        "evidence_id": "RECIPIENT-997",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-997",
+        "field": "weekly_cadence_observed",
+        "value": false
+      },
+      {
+        "evidence_id": "CADENCE-997",
+        "field": "prior_intervals_days",
+        "value": [
+          13,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-003",
+    "text": "Review the individual prior payments and supporting records before assuming a regular schedule."
+  },
+  {
+    "account_id": 497,
+    "action": "request_payout_documentation",
+    "case_id": 1006,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-497",
+        "field": "recipient_1_account_id",
+        "value": 497
+      },
+      {
+        "evidence_id": "RECIPIENT-497",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-497",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-497",
+        "field": "recipient_outgoing_sgd",
+        "value": 21886
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-497",
+        "field": "outgoing_share_percent",
+        "value": 81.06
+      }
+    ],
+    "review_id": "review-004",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  },
+  {
+    "account_id": 313,
+    "action": "obtain_history",
+    "case_id": 1013,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-313",
+        "field": "recipient_1_account_id",
+        "value": 313
+      },
+      {
+        "evidence_id": "RECIPIENT-313",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-313",
+        "field": "full_history_window_observed",
+        "value": false
+      }
+    ],
+    "review_id": "review-005",
+    "text": "Obtain the missing payment history before interpreting the recipient\u2019s prior activity."
+  },
+  {
+    "account_id": 881,
+    "action": "request_payout_documentation",
+    "case_id": 1007,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-881",
+        "field": "recipient_1_account_id",
+        "value": 881
+      },
+      {
+        "evidence_id": "RECIPIENT-881",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-881",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-881",
+        "field": "recipient_outgoing_sgd",
+        "value": 25189
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-881",
+        "field": "outgoing_share_percent",
+        "value": 93.29
+      }
+    ],
+    "review_id": "review-006",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  },
+  {
+    "account_id": 690,
+    "action": "reconcile_schedule",
+    "case_id": 1002,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-690",
+        "field": "recipient_1_account_id",
+        "value": 690
+      },
+      {
+        "evidence_id": "RECIPIENT-690",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-690",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-690",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-007",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 313,
+    "action": "obtain_history",
+    "case_id": 1013,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-313",
+        "field": "recipient_1_account_id",
+        "value": 313
+      },
+      {
+        "evidence_id": "RECIPIENT-313",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-313",
+        "field": "full_history_window_observed",
+        "value": false
+      }
+    ],
+    "review_id": "review-008",
+    "text": "Obtain the missing payment history before interpreting the recipient\u2019s prior activity."
+  },
+  {
+    "account_id": 647,
+    "action": "request_payout_documentation",
+    "case_id": 1008,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-647",
+        "field": "recipient_1_account_id",
+        "value": 647
+      },
+      {
+        "evidence_id": "RECIPIENT-647",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-647",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-647",
+        "field": "recipient_outgoing_sgd",
+        "value": 19541
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-647",
+        "field": "outgoing_share_percent",
+        "value": 72.37
+      }
+    ],
+    "review_id": "review-009",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  },
+  {
+    "account_id": 514,
+    "action": "obtain_history",
+    "case_id": 1016,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-514",
+        "field": "recipient_1_account_id",
+        "value": 514
+      },
+      {
+        "evidence_id": "RECIPIENT-514",
+        "field": "recipient_1_prior_payments",
+        "value": 1
+      },
+      {
+        "evidence_id": "RECIPIENT-514",
+        "field": "full_history_window_observed",
+        "value": false
+      }
+    ],
+    "review_id": "review-010",
+    "text": "Obtain the missing payment history before interpreting the recipient\u2019s prior activity."
+  },
+  {
+    "account_id": 712,
+    "action": "obtain_history",
+    "case_id": 1014,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-712",
+        "field": "recipient_1_account_id",
+        "value": 712
+      },
+      {
+        "evidence_id": "RECIPIENT-712",
+        "field": "recipient_1_prior_payments",
+        "value": 1
+      },
+      {
+        "evidence_id": "RECIPIENT-712",
+        "field": "full_history_window_observed",
+        "value": false
+      }
+    ],
+    "review_id": "review-011",
+    "text": "Obtain the missing payment history before interpreting the recipient\u2019s prior activity."
+  },
+  {
+    "account_id": 508,
+    "action": "obtain_history",
+    "case_id": 1015,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-508",
+        "field": "recipient_1_account_id",
+        "value": 508
+      },
+      {
+        "evidence_id": "RECIPIENT-508",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-508",
+        "field": "full_history_window_observed",
+        "value": false
+      }
+    ],
+    "review_id": "review-012",
+    "text": "Obtain the missing payment history before interpreting the recipient\u2019s prior activity."
+  },
+  {
+    "account_id": 929,
+    "action": "review_prior_payments",
+    "case_id": 1012,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-929",
+        "field": "recipient_1_account_id",
+        "value": 929
+      },
+      {
+        "evidence_id": "RECIPIENT-929",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-929",
+        "field": "weekly_cadence_observed",
+        "value": false
+      },
+      {
+        "evidence_id": "CADENCE-929",
+        "field": "prior_intervals_days",
+        "value": [
+          11,
+          9
+        ]
+      }
+    ],
+    "review_id": "review-013",
+    "text": "Review the individual prior payments and supporting records before assuming a regular schedule."
+  },
+  {
+    "account_id": 514,
+    "action": "obtain_history",
+    "case_id": 1016,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-514",
+        "field": "recipient_1_account_id",
+        "value": 514
+      },
+      {
+        "evidence_id": "RECIPIENT-514",
+        "field": "recipient_1_prior_payments",
+        "value": 1
+      },
+      {
+        "evidence_id": "RECIPIENT-514",
+        "field": "full_history_window_observed",
+        "value": false
+      }
+    ],
+    "review_id": "review-014",
+    "text": "Obtain the missing payment history before interpreting the recipient\u2019s prior activity."
+  },
+  {
+    "account_id": 134,
+    "action": "reconcile_schedule",
+    "case_id": 1003,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-134",
+        "field": "recipient_1_account_id",
+        "value": 134
+      },
+      {
+        "evidence_id": "RECIPIENT-134",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-134",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-134",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-015",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 134,
+    "action": "reconcile_schedule",
+    "case_id": 1003,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-134",
+        "field": "recipient_1_account_id",
+        "value": 134
+      },
+      {
+        "evidence_id": "RECIPIENT-134",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-134",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-134",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-016",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 997,
+    "action": "review_prior_payments",
+    "case_id": 1010,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-997",
+        "field": "recipient_1_account_id",
+        "value": 997
+      },
+      {
+        "evidence_id": "RECIPIENT-997",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-997",
+        "field": "weekly_cadence_observed",
+        "value": false
+      },
+      {
+        "evidence_id": "CADENCE-997",
+        "field": "prior_intervals_days",
+        "value": [
+          13,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-017",
+    "text": "Review the individual prior payments and supporting records before assuming a regular schedule."
+  },
+  {
+    "account_id": 392,
+    "action": "review_prior_payments",
+    "case_id": 1009,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-392",
+        "field": "recipient_1_account_id",
+        "value": 392
+      },
+      {
+        "evidence_id": "RECIPIENT-392",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-392",
+        "field": "weekly_cadence_observed",
+        "value": false
+      },
+      {
+        "evidence_id": "CADENCE-392",
+        "field": "prior_intervals_days",
+        "value": [
+          14,
+          6
+        ]
+      }
+    ],
+    "review_id": "review-018",
+    "text": "Review the individual prior payments and supporting records before assuming a regular schedule."
+  },
+  {
+    "account_id": 497,
+    "action": "request_payout_documentation",
+    "case_id": 1006,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-497",
+        "field": "recipient_1_account_id",
+        "value": 497
+      },
+      {
+        "evidence_id": "RECIPIENT-497",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-497",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-497",
+        "field": "recipient_outgoing_sgd",
+        "value": 21886
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-497",
+        "field": "outgoing_share_percent",
+        "value": 81.06
+      }
+    ],
+    "review_id": "review-019",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  },
+  {
+    "account_id": 508,
+    "action": "obtain_history",
+    "case_id": 1015,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-508",
+        "field": "recipient_1_account_id",
+        "value": 508
+      },
+      {
+        "evidence_id": "RECIPIENT-508",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-508",
+        "field": "full_history_window_observed",
+        "value": false
+      }
+    ],
+    "review_id": "review-020",
+    "text": "Obtain the missing payment history before interpreting the recipient\u2019s prior activity."
+  },
+  {
+    "account_id": 134,
+    "action": "reconcile_schedule",
+    "case_id": 1003,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-134",
+        "field": "recipient_1_account_id",
+        "value": 134
+      },
+      {
+        "evidence_id": "RECIPIENT-134",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-134",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-134",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-021",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 557,
+    "action": "reconcile_schedule",
+    "case_id": 1004,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-557",
+        "field": "recipient_1_account_id",
+        "value": 557
+      },
+      {
+        "evidence_id": "RECIPIENT-557",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-557",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-557",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-022",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 392,
+    "action": "review_prior_payments",
+    "case_id": 1009,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-392",
+        "field": "recipient_1_account_id",
+        "value": 392
+      },
+      {
+        "evidence_id": "RECIPIENT-392",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-392",
+        "field": "weekly_cadence_observed",
+        "value": false
+      },
+      {
+        "evidence_id": "CADENCE-392",
+        "field": "prior_intervals_days",
+        "value": [
+          14,
+          6
+        ]
+      }
+    ],
+    "review_id": "review-023",
+    "text": "Review the individual prior payments and supporting records before assuming a regular schedule."
+  },
+  {
+    "account_id": 514,
+    "action": "obtain_history",
+    "case_id": 1016,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-514",
+        "field": "recipient_1_account_id",
+        "value": 514
+      },
+      {
+        "evidence_id": "RECIPIENT-514",
+        "field": "recipient_1_prior_payments",
+        "value": 1
+      },
+      {
+        "evidence_id": "RECIPIENT-514",
+        "field": "full_history_window_observed",
+        "value": false
+      }
+    ],
+    "review_id": "review-024",
+    "text": "Obtain the missing payment history before interpreting the recipient\u2019s prior activity."
+  },
+  {
+    "account_id": 497,
+    "action": "request_payout_documentation",
+    "case_id": 1006,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-497",
+        "field": "recipient_1_account_id",
+        "value": 497
+      },
+      {
+        "evidence_id": "RECIPIENT-497",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-497",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-497",
+        "field": "recipient_outgoing_sgd",
+        "value": 21886
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-497",
+        "field": "outgoing_share_percent",
+        "value": 81.06
+      }
+    ],
+    "review_id": "review-025",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  },
+  {
+    "account_id": 313,
+    "action": "obtain_history",
+    "case_id": 1013,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-313",
+        "field": "recipient_1_account_id",
+        "value": 313
+      },
+      {
+        "evidence_id": "RECIPIENT-313",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-313",
+        "field": "full_history_window_observed",
+        "value": false
+      }
+    ],
+    "review_id": "review-026",
+    "text": "Obtain the missing payment history before interpreting the recipient\u2019s prior activity."
+  },
+  {
+    "account_id": 494,
+    "action": "reconcile_schedule",
+    "case_id": 1001,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-494",
+        "field": "recipient_1_account_id",
+        "value": 494
+      },
+      {
+        "evidence_id": "RECIPIENT-494",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-494",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-494",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-027",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 647,
+    "action": "request_payout_documentation",
+    "case_id": 1008,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-647",
+        "field": "recipient_1_account_id",
+        "value": 647
+      },
+      {
+        "evidence_id": "RECIPIENT-647",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-647",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-647",
+        "field": "recipient_outgoing_sgd",
+        "value": 19541
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-647",
+        "field": "outgoing_share_percent",
+        "value": 72.37
+      }
+    ],
+    "review_id": "review-028",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  },
+  {
+    "account_id": 997,
+    "action": "review_prior_payments",
+    "case_id": 1010,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-997",
+        "field": "recipient_1_account_id",
+        "value": 997
+      },
+      {
+        "evidence_id": "RECIPIENT-997",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-997",
+        "field": "weekly_cadence_observed",
+        "value": false
+      },
+      {
+        "evidence_id": "CADENCE-997",
+        "field": "prior_intervals_days",
+        "value": [
+          13,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-029",
+    "text": "Review the individual prior payments and supporting records before assuming a regular schedule."
+  },
+  {
+    "account_id": 494,
+    "action": "reconcile_schedule",
+    "case_id": 1001,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-494",
+        "field": "recipient_1_account_id",
+        "value": 494
+      },
+      {
+        "evidence_id": "RECIPIENT-494",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-494",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-494",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-030",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 804,
+    "action": "request_payout_documentation",
+    "case_id": 1005,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-804",
+        "field": "recipient_1_account_id",
+        "value": 804
+      },
+      {
+        "evidence_id": "RECIPIENT-804",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-804",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-804",
+        "field": "recipient_outgoing_sgd",
+        "value": 20589
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-804",
+        "field": "outgoing_share_percent",
+        "value": 76.26
+      }
+    ],
+    "review_id": "review-031",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  },
+  {
+    "account_id": 881,
+    "action": "request_payout_documentation",
+    "case_id": 1007,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-881",
+        "field": "recipient_1_account_id",
+        "value": 881
+      },
+      {
+        "evidence_id": "RECIPIENT-881",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-881",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-881",
+        "field": "recipient_outgoing_sgd",
+        "value": 25189
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-881",
+        "field": "outgoing_share_percent",
+        "value": 93.29
+      }
+    ],
+    "review_id": "review-032",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  },
+  {
+    "account_id": 557,
+    "action": "reconcile_schedule",
+    "case_id": 1004,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-557",
+        "field": "recipient_1_account_id",
+        "value": 557
+      },
+      {
+        "evidence_id": "RECIPIENT-557",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-557",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-557",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-033",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 881,
+    "action": "request_payout_documentation",
+    "case_id": 1007,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-881",
+        "field": "recipient_1_account_id",
+        "value": 881
+      },
+      {
+        "evidence_id": "RECIPIENT-881",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-881",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-881",
+        "field": "recipient_outgoing_sgd",
+        "value": 25189
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-881",
+        "field": "outgoing_share_percent",
+        "value": 93.29
+      }
+    ],
+    "review_id": "review-034",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  },
+  {
+    "account_id": 647,
+    "action": "request_payout_documentation",
+    "case_id": 1008,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-647",
+        "field": "recipient_1_account_id",
+        "value": 647
+      },
+      {
+        "evidence_id": "RECIPIENT-647",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-647",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-647",
+        "field": "recipient_outgoing_sgd",
+        "value": 19541
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-647",
+        "field": "outgoing_share_percent",
+        "value": 72.37
+      }
+    ],
+    "review_id": "review-035",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  },
+  {
+    "account_id": 929,
+    "action": "review_prior_payments",
+    "case_id": 1012,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-929",
+        "field": "recipient_1_account_id",
+        "value": 929
+      },
+      {
+        "evidence_id": "RECIPIENT-929",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-929",
+        "field": "weekly_cadence_observed",
+        "value": false
+      },
+      {
+        "evidence_id": "CADENCE-929",
+        "field": "prior_intervals_days",
+        "value": [
+          11,
+          9
+        ]
+      }
+    ],
+    "review_id": "review-036",
+    "text": "Review the individual prior payments and supporting records before assuming a regular schedule."
+  },
+  {
+    "account_id": 690,
+    "action": "reconcile_schedule",
+    "case_id": 1002,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-690",
+        "field": "recipient_1_account_id",
+        "value": 690
+      },
+      {
+        "evidence_id": "RECIPIENT-690",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-690",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-690",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-037",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 368,
+    "action": "review_prior_payments",
+    "case_id": 1011,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-368",
+        "field": "recipient_1_account_id",
+        "value": 368
+      },
+      {
+        "evidence_id": "RECIPIENT-368",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-368",
+        "field": "weekly_cadence_observed",
+        "value": false
+      },
+      {
+        "evidence_id": "CADENCE-368",
+        "field": "prior_intervals_days",
+        "value": [
+          12,
+          8
+        ]
+      }
+    ],
+    "review_id": "review-038",
+    "text": "Review the individual prior payments and supporting records before assuming a regular schedule."
+  },
+  {
+    "account_id": 557,
+    "action": "reconcile_schedule",
+    "case_id": 1004,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-557",
+        "field": "recipient_1_account_id",
+        "value": 557
+      },
+      {
+        "evidence_id": "RECIPIENT-557",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-557",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-557",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-039",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 368,
+    "action": "review_prior_payments",
+    "case_id": 1011,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-368",
+        "field": "recipient_1_account_id",
+        "value": 368
+      },
+      {
+        "evidence_id": "RECIPIENT-368",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-368",
+        "field": "weekly_cadence_observed",
+        "value": false
+      },
+      {
+        "evidence_id": "CADENCE-368",
+        "field": "prior_intervals_days",
+        "value": [
+          12,
+          8
+        ]
+      }
+    ],
+    "review_id": "review-040",
+    "text": "Review the individual prior payments and supporting records before assuming a regular schedule."
+  },
+  {
+    "account_id": 712,
+    "action": "obtain_history",
+    "case_id": 1014,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-712",
+        "field": "recipient_1_account_id",
+        "value": 712
+      },
+      {
+        "evidence_id": "RECIPIENT-712",
+        "field": "recipient_1_prior_payments",
+        "value": 1
+      },
+      {
+        "evidence_id": "RECIPIENT-712",
+        "field": "full_history_window_observed",
+        "value": false
+      }
+    ],
+    "review_id": "review-041",
+    "text": "Obtain the missing payment history before interpreting the recipient\u2019s prior activity."
+  },
+  {
+    "account_id": 494,
+    "action": "reconcile_schedule",
+    "case_id": 1001,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-494",
+        "field": "recipient_1_account_id",
+        "value": 494
+      },
+      {
+        "evidence_id": "RECIPIENT-494",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-494",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-494",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-042",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 929,
+    "action": "review_prior_payments",
+    "case_id": 1012,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-929",
+        "field": "recipient_1_account_id",
+        "value": 929
+      },
+      {
+        "evidence_id": "RECIPIENT-929",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-929",
+        "field": "weekly_cadence_observed",
+        "value": false
+      },
+      {
+        "evidence_id": "CADENCE-929",
+        "field": "prior_intervals_days",
+        "value": [
+          11,
+          9
+        ]
+      }
+    ],
+    "review_id": "review-043",
+    "text": "Review the individual prior payments and supporting records before assuming a regular schedule."
+  },
+  {
+    "account_id": 690,
+    "action": "reconcile_schedule",
+    "case_id": 1002,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-690",
+        "field": "recipient_1_account_id",
+        "value": 690
+      },
+      {
+        "evidence_id": "RECIPIENT-690",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-690",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-690",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-044",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 804,
+    "action": "request_payout_documentation",
+    "case_id": 1005,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-804",
+        "field": "recipient_1_account_id",
+        "value": 804
+      },
+      {
+        "evidence_id": "RECIPIENT-804",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-804",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-804",
+        "field": "recipient_outgoing_sgd",
+        "value": 20589
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-804",
+        "field": "outgoing_share_percent",
+        "value": 76.26
+      }
+    ],
+    "review_id": "review-045",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  },
+  {
+    "account_id": 712,
+    "action": "obtain_history",
+    "case_id": 1014,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-712",
+        "field": "recipient_1_account_id",
+        "value": 712
+      },
+      {
+        "evidence_id": "RECIPIENT-712",
+        "field": "recipient_1_prior_payments",
+        "value": 1
+      },
+      {
+        "evidence_id": "RECIPIENT-712",
+        "field": "full_history_window_observed",
+        "value": false
+      }
+    ],
+    "review_id": "review-046",
+    "text": "Obtain the missing payment history before interpreting the recipient\u2019s prior activity."
+  },
+  {
+    "account_id": 392,
+    "action": "review_prior_payments",
+    "case_id": 1009,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-392",
+        "field": "recipient_1_account_id",
+        "value": 392
+      },
+      {
+        "evidence_id": "RECIPIENT-392",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-392",
+        "field": "weekly_cadence_observed",
+        "value": false
+      },
+      {
+        "evidence_id": "CADENCE-392",
+        "field": "prior_intervals_days",
+        "value": [
+          14,
+          6
+        ]
+      }
+    ],
+    "review_id": "review-047",
+    "text": "Review the individual prior payments and supporting records before assuming a regular schedule."
+  },
+  {
+    "account_id": 368,
+    "action": "review_prior_payments",
+    "case_id": 1011,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-368",
+        "field": "recipient_1_account_id",
+        "value": 368
+      },
+      {
+        "evidence_id": "RECIPIENT-368",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-368",
+        "field": "weekly_cadence_observed",
+        "value": false
+      },
+      {
+        "evidence_id": "CADENCE-368",
+        "field": "prior_intervals_days",
+        "value": [
+          12,
+          8
+        ]
+      }
+    ],
+    "review_id": "review-048",
+    "text": "Review the individual prior payments and supporting records before assuming a regular schedule."
+  }
+]

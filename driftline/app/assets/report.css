@@ -1,0 +1,60 @@
+:root {
+    color-scheme: dark;
+    --navy: #0b1b33;
+    --surface: #101f36;
+    --line: #2b4466;
+    --accent: #5b8cff;
+    --text: #f7f8fa;
+    --muted: #b3c2d8;
+    --figures: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #091526;
+    color: var(--text);
+    font: 16px/1.6 "Space Grotesk", "Segoe UI", sans-serif;
+}
+main { max-width: 860px; margin: 0 auto; padding: clamp(16px, 5vw, 52px); }
+header, section {
+    padding: clamp(17px, 4vw, 28px);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+    overflow-wrap: anywhere;
+}
+header {
+    border-top: 3px solid var(--accent);
+    background: linear-gradient(115deg, var(--navy), #152e55);
+}
+section { margin-top: 14px; }
+.brand { display: block; width: 164px; max-width: 100%; margin: -12px 0 6px -10px; mix-blend-mode: lighten; }
+.brand-print { display: none; }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(1.65rem, 4vw, 2.35rem); letter-spacing: -.045em; line-height: 1.15; }
+h2 { font-size: 1.15rem; margin-bottom: .55rem; }
+header p { margin-top: .6rem; }
+small, header p, footer { color: var(--muted); }
+ul, ol { margin: .5rem 0 0; padding-left: 1.5rem; }
+li + li { margin-top: .6rem; }
+li::marker { color: var(--accent); font-family: var(--figures); }
+code, time, .figure { font: .87em var(--figures); }
+code { color: #a5bfff; background: var(--navy); padding: .15rem .35rem; border-radius: .25rem; }
+footer { margin-top: 1.2rem; font-size: .9rem; }
+@media print {
+    :root {
+        color-scheme: light;
+        --text: #0b1b33;
+        --muted: #334155;
+        --line: #cbd5e1;
+        --accent: #2563eb;
+    }
+    body, header, section { background: #fff; }
+    main { max-width: none; padding: 0; }
+    .brand { display: none; }
+    .brand-print { display: block; width: 135px; margin: 0 0 .6rem; }
+    section { padding: .8rem 1rem; }
+    code { color: #0b1b33; background: transparent; }
+    h2 { break-after: avoid; }
+    li { break-inside: avoid; }
+}

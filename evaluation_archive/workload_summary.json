@@ -1,0 +1,7 @@
+{
+  "days": 90,
+  "interval_minutes": 30,
+  "customer_day_cases": 115,
+  "alerts": 1767,
+  "median_cases_per_day": 1.0
+}

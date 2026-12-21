@@ -1,0 +1,10 @@
+**
+!driftline/
+!driftline/**
+!pyproject.toml
+!README.md
+**/__pycache__/
+**/*.pyc
+**/*.db
+**/*.sqlite*
+**/.env*

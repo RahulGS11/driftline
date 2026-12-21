@@ -1,0 +1,42 @@
+[server]
+address = "127.0.0.1"
+port = 8502
+maxUploadSize = 5
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+base = "dark"
+primaryColor = "#5B8CFF"
+backgroundColor = "#091526"
+secondaryBackgroundColor = "#132644"
+textColor = "#F7F8FA"
+linkColor = "#8EADFF"
+borderColor = "#2B4466"
+dataframeBorderColor = "#2B4466"
+dataframeHeaderBackgroundColor = "#132644"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "0.625rem"
+font = "Space Grotesk"
+headingFont = "Space Grotesk"
+headingFontWeights = 700
+
+[[theme.fontFaces]]
+family = "Space Grotesk"
+url = "app/static/fonts/SpaceGrotesk_400Regular.ttf"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Space Grotesk"
+url = "app/static/fonts/SpaceGrotesk_700Bold.ttf"
+weight = 700
+
+[theme.sidebar]
+backgroundColor = "#0B1B33"
+secondaryBackgroundColor = "#132644"

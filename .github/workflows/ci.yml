@@ -1,0 +1,48 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -e '.[test]'
+      - run: python -m ruff check --select E9,F821 driftline evaluation tests examples
+      - run: python -m mypy --strict driftline/rules/v2.py
+      - run: python -m pytest -q --ignore=tests/test_postgres.py
+      - run: python examples/replay.py
+      - run: python -m evaluation.agent_eval --scripted --output "$RUNNER_TEMP/agent"
+  postgres:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: synthetic-demo
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    env:
+      DRIFTLINE_TEST_POSTGRES: "1"
+      DRIFTLINE_TEST_MONITOR_URL: postgresql+psycopg://postgres:synthetic-demo@127.0.0.1:5432/postgres
+      DRIFTLINE_TEST_OPTIMISATION_URL: postgresql+psycopg://postgres:synthetic-demo@127.0.0.1:5432/postgres
+      DRIFTLINE_DB_PASSWORD: synthetic-demo
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e '.[test]'
+      - run: python -m pytest -q tests/test_postgres.py tests/test_monitoring_workspace.py tests/test_optimisation.py

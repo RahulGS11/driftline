@@ -1,0 +1,200 @@
+[
+  {
+    "account_id": 872,
+    "action": "request_payout_documentation",
+    "case_id": 902,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "recipient_1_account_id",
+        "value": 872
+      },
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-872",
+        "field": "recipient_outgoing_sgd",
+        "value": 24000
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-872",
+        "field": "outgoing_share_percent",
+        "value": 88.89
+      }
+    ],
+    "review_id": "review-001",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  },
+  {
+    "account_id": 872,
+    "action": "reconcile_schedule",
+    "case_id": 901,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "recipient_1_account_id",
+        "value": 872
+      },
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-872",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-872",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-002",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 872,
+    "action": "reconcile_schedule",
+    "case_id": 901,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "recipient_1_account_id",
+        "value": 872
+      },
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-872",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-872",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-003",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 872,
+    "action": "reconcile_schedule",
+    "case_id": 901,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "recipient_1_account_id",
+        "value": 872
+      },
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "recipient_1_prior_payments",
+        "value": 3
+      },
+      {
+        "evidence_id": "CADENCE-872",
+        "field": "weekly_cadence_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "CADENCE-872",
+        "field": "prior_intervals_days",
+        "value": [
+          7,
+          7
+        ]
+      }
+    ],
+    "review_id": "review-004",
+    "text": "Reconcile the payout with the recipient\u2019s observed payment schedule and supporting records."
+  },
+  {
+    "account_id": 872,
+    "action": "request_payout_documentation",
+    "case_id": 902,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "recipient_1_account_id",
+        "value": 872
+      },
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-872",
+        "field": "recipient_outgoing_sgd",
+        "value": 24000
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-872",
+        "field": "outgoing_share_percent",
+        "value": 88.89
+      }
+    ],
+    "review_id": "review-005",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  },
+  {
+    "account_id": 872,
+    "action": "request_payout_documentation",
+    "case_id": 902,
+    "references": [
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "recipient_1_account_id",
+        "value": 872
+      },
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "recipient_1_prior_payments",
+        "value": 0
+      },
+      {
+        "evidence_id": "RECIPIENT-872",
+        "field": "full_history_window_observed",
+        "value": true
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-872",
+        "field": "recipient_outgoing_sgd",
+        "value": 24000
+      },
+      {
+        "evidence_id": "PAYOUT-SHARE-872",
+        "field": "outgoing_share_percent",
+        "value": 88.89
+      }
+    ],
+    "review_id": "review-006",
+    "text": "Request the invoice or settlement record for the payout to this recipient."
+  }
+]

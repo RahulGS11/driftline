@@ -1,0 +1,371 @@
+{
+  "detection": {
+    "snapshots": 20,
+    "flags": 17,
+    "flagged_by_label": {
+      "legitimate": 10,
+      "scripted_suspicious": 7
+    },
+    "unavailable": {
+      "R1": {
+        "insufficient_history": 5
+      },
+      "R2": {},
+      "R3": {}
+    },
+    "fixed_threshold_sgd": 10000,
+    "comparisons": {
+      "combined": {
+        "tp": 7,
+        "fp": 10,
+        "tn": 0,
+        "fn": 3,
+        "n": 20,
+        "precision": {
+          "numerator": 7,
+          "denominator": 17,
+          "value": 0.4117647058823529
+        },
+        "recall": {
+          "numerator": 7,
+          "denominator": 10,
+          "value": 0.7
+        },
+        "false_positive_rate": {
+          "numerator": 10,
+          "denominator": 10,
+          "value": 1.0
+        }
+      },
+      "R1": {
+        "tp": 5,
+        "fp": 10,
+        "tn": 0,
+        "fn": 0,
+        "n": 15,
+        "precision": {
+          "numerator": 5,
+          "denominator": 15,
+          "value": 0.3333333333333333
+        },
+        "recall": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0
+        },
+        "false_positive_rate": {
+          "numerator": 10,
+          "denominator": 10,
+          "value": 1.0
+        }
+      },
+      "R2": {
+        "tp": 3,
+        "fp": 3,
+        "tn": 7,
+        "fn": 7,
+        "n": 20,
+        "precision": {
+          "numerator": 3,
+          "denominator": 6,
+          "value": 0.5
+        },
+        "recall": {
+          "numerator": 3,
+          "denominator": 10,
+          "value": 0.3
+        },
+        "false_positive_rate": {
+          "numerator": 3,
+          "denominator": 10,
+          "value": 0.3
+        }
+      },
+      "R3": {
+        "tp": 0,
+        "fp": 1,
+        "tn": 9,
+        "fn": 10,
+        "n": 20,
+        "precision": {
+          "numerator": 0,
+          "denominator": 1,
+          "value": 0.0
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 10,
+          "value": 0.0
+        },
+        "false_positive_rate": {
+          "numerator": 1,
+          "denominator": 10,
+          "value": 0.1
+        }
+      },
+      "fixed_on_r1_eligible": {
+        "tp": 5,
+        "fp": 10,
+        "tn": 0,
+        "fn": 0,
+        "n": 15,
+        "precision": {
+          "numerator": 5,
+          "denominator": 15,
+          "value": 0.3333333333333333
+        },
+        "recall": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0
+        },
+        "false_positive_rate": {
+          "numerator": 10,
+          "denominator": 10,
+          "value": 1.0
+        }
+      }
+    }
+  },
+  "investigations": {
+    "sql_template": {
+      "outcomes": {
+        "completed": 17,
+        "incomplete": 0,
+        "failed": 0
+      },
+      "completion": {
+        "numerator": 17,
+        "denominator": 17,
+        "value": 1.0
+      },
+      "fact_coverage": {
+        "numerator": 34,
+        "denominator": 51,
+        "value": 0.6666666666666666
+      },
+      "evidence_support": {
+        "numerator": 34,
+        "denominator": 34,
+        "value": 1.0
+      },
+      "zero_observation_runs": 0,
+      "first_draft_structure": null,
+      "structure_after_repair": null,
+      "valid_tool_requests": null,
+      "latency": {
+        "warm": {
+          "n": 0,
+          "median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "cold": {
+          "n": 0,
+          "median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "unknown": {
+          "n": 0,
+          "median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "no_model": {
+          "n": 17,
+          "median_ms": 8,
+          "min_ms": 6,
+          "max_ms": 13
+        }
+      },
+      "totals": {
+        "expected_facts": 51,
+        "covered_facts": 34,
+        "observations": 34,
+        "supported_observations": 34,
+        "draft_attempted": 0,
+        "first_draft_structure_valid": 0,
+        "any_draft_structure_valid": 0,
+        "invalid_structure_drafts": 0,
+        "invalid_evidence_drafts": 0,
+        "accepted_tool_requests": 85,
+        "rejected_tool_requests": 0,
+        "skipped_tool_requests": 0,
+        "completed_lookups": 85,
+        "additional_sql_evidence_queries": 51,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "model_turns": 0
+      }
+    },
+    "fixed_summary": {
+      "outcomes": {
+        "completed": 15,
+        "incomplete": 2,
+        "failed": 0
+      },
+      "completion": {
+        "numerator": 15,
+        "denominator": 17,
+        "value": 0.8823529411764706
+      },
+      "fact_coverage": {
+        "numerator": 30,
+        "denominator": 51,
+        "value": 0.5882352941176471
+      },
+      "evidence_support": {
+        "numerator": 44,
+        "denominator": 44,
+        "value": 1.0
+      },
+      "zero_observation_runs": 2,
+      "first_draft_structure": {
+        "numerator": 17,
+        "denominator": 17,
+        "value": 1.0
+      },
+      "structure_after_repair": {
+        "numerator": 17,
+        "denominator": 17,
+        "value": 1.0
+      },
+      "valid_tool_requests": null,
+      "latency": {
+        "warm": {
+          "n": 16,
+          "median_ms": 6376.0,
+          "min_ms": 4118,
+          "max_ms": 10174
+        },
+        "cold": {
+          "n": 1,
+          "median_ms": 14447,
+          "min_ms": 14447,
+          "max_ms": 14447
+        },
+        "unknown": {
+          "n": 0,
+          "median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "no_model": {
+          "n": 0,
+          "median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        }
+      },
+      "totals": {
+        "expected_facts": 51,
+        "covered_facts": 30,
+        "observations": 44,
+        "supported_observations": 44,
+        "draft_attempted": 17,
+        "first_draft_structure_valid": 17,
+        "any_draft_structure_valid": 17,
+        "invalid_structure_drafts": 0,
+        "invalid_evidence_drafts": 6,
+        "accepted_tool_requests": 85,
+        "rejected_tool_requests": 0,
+        "skipped_tool_requests": 0,
+        "completed_lookups": 85,
+        "additional_sql_evidence_queries": 51,
+        "input_tokens": 15655,
+        "output_tokens": 1979,
+        "model_turns": 21
+      }
+    },
+    "adaptive_agent": {
+      "outcomes": {
+        "completed": 17,
+        "incomplete": 0,
+        "failed": 0
+      },
+      "completion": {
+        "numerator": 17,
+        "denominator": 17,
+        "value": 1.0
+      },
+      "fact_coverage": {
+        "numerator": 34,
+        "denominator": 51,
+        "value": 0.6666666666666666
+      },
+      "evidence_support": {
+        "numerator": 34,
+        "denominator": 34,
+        "value": 1.0
+      },
+      "zero_observation_runs": 0,
+      "first_draft_structure": {
+        "numerator": 17,
+        "denominator": 17,
+        "value": 1.0
+      },
+      "structure_after_repair": {
+        "numerator": 17,
+        "denominator": 17,
+        "value": 1.0
+      },
+      "valid_tool_requests": {
+        "numerator": 17,
+        "denominator": 17,
+        "value": 1.0
+      },
+      "latency": {
+        "warm": {
+          "n": 17,
+          "median_ms": 10923,
+          "min_ms": 7346,
+          "max_ms": 13619
+        },
+        "cold": {
+          "n": 0,
+          "median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "unknown": {
+          "n": 0,
+          "median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        },
+        "no_model": {
+          "n": 0,
+          "median_ms": null,
+          "min_ms": null,
+          "max_ms": null
+        }
+      },
+      "totals": {
+        "expected_facts": 51,
+        "covered_facts": 34,
+        "observations": 34,
+        "supported_observations": 34,
+        "draft_attempted": 17,
+        "first_draft_structure_valid": 17,
+        "any_draft_structure_valid": 17,
+        "invalid_structure_drafts": 0,
+        "invalid_evidence_drafts": 13,
+        "accepted_tool_requests": 17,
+        "rejected_tool_requests": 0,
+        "skipped_tool_requests": 0,
+        "completed_lookups": 17,
+        "additional_sql_evidence_queries": 17,
+        "input_tokens": 35532,
+        "output_tokens": 3534,
+        "model_turns": 64
+      }
+    }
+  },
+  "review_coverage": {
+    "flagged": 17,
+    "target": 12,
+    "target_met": true
+  },
+  "manual_review": "Assess unknowns and grounded analyst checks in the review worksheet."
+}

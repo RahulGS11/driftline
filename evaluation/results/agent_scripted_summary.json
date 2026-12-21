@@ -1,0 +1,2286 @@
+{
+  "by_question": {
+    "baseline": {
+      "adaptive_day7": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "evidence_recall": {
+          "success": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "reference_fact_coverage": {
+          "success": 35,
+          "total": 35,
+          "value": 1.0,
+          "wilson_95": [
+            0.9010990076755959,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 20,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 50
+        }
+      },
+      "adaptive_day8": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "evidence_recall": {
+          "success": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "reference_fact_coverage": {
+          "success": 35,
+          "total": 35,
+          "value": 1.0,
+          "wilson_95": [
+            0.9010990076755959,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 20,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 50
+        }
+      },
+      "adaptive_day8_no_reminder": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "evidence_recall": {
+          "success": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "reference_fact_coverage": {
+          "success": 35,
+          "total": 35,
+          "value": 1.0,
+          "wilson_95": [
+            0.9010990076755959,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 20,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 50
+        }
+      },
+      "fixed_summary": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 20,
+          "total": 90,
+          "value": 0.2222222222222222,
+          "wilson_95": [
+            0.14871335473639324,
+            0.31847310391045497
+          ]
+        },
+        "evidence_recall": {
+          "success": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "reference_fact_coverage": {
+          "success": 35,
+          "total": 35,
+          "value": 1.0,
+          "wilson_95": [
+            0.9010990076755959,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 90,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 15
+        }
+      },
+      "sql_template": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 20,
+          "total": 90,
+          "value": 0.2222222222222222,
+          "wilson_95": [
+            0.14871335473639324,
+            0.31847310391045497
+          ]
+        },
+        "evidence_recall": {
+          "success": 20,
+          "total": 20,
+          "value": 1.0,
+          "wilson_95": [
+            0.8388748419471806,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "load_counts": {
+          "no_model": 15
+        },
+        "median_ms": {
+          "no_model": 0
+        },
+        "order": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "reference_fact_coverage": {
+          "success": 35,
+          "total": 35,
+          "value": 1.0,
+          "wilson_95": [
+            0.9010990076755959,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 90,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 0
+        }
+      }
+    },
+    "movement": {
+      "adaptive_day7": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "evidence_recall": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "reference_fact_coverage": {
+          "success": 30,
+          "total": 30,
+          "value": 1.0,
+          "wilson_95": [
+            0.8864866068260312,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 15,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 45
+        }
+      },
+      "adaptive_day8": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "evidence_recall": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "reference_fact_coverage": {
+          "success": 30,
+          "total": 30,
+          "value": 1.0,
+          "wilson_95": [
+            0.8864866068260312,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 15,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 45
+        }
+      },
+      "adaptive_day8_no_reminder": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "evidence_recall": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "reference_fact_coverage": {
+          "success": 30,
+          "total": 30,
+          "value": 1.0,
+          "wilson_95": [
+            0.8864866068260312,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 15,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 45
+        }
+      },
+      "fixed_summary": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 15,
+          "total": 110,
+          "value": 0.13636363636363635,
+          "wilson_95": [
+            0.08441156444990071,
+            0.21285675213058225
+          ]
+        },
+        "evidence_recall": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "reference_fact_coverage": {
+          "success": 30,
+          "total": 30,
+          "value": 1.0,
+          "wilson_95": [
+            0.8864866068260312,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 110,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 15
+        }
+      },
+      "sql_template": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 15,
+          "total": 110,
+          "value": 0.13636363636363635,
+          "wilson_95": [
+            0.08441156444990071,
+            0.21285675213058225
+          ]
+        },
+        "evidence_recall": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "load_counts": {
+          "no_model": 15
+        },
+        "median_ms": {
+          "no_model": 0
+        },
+        "order": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "reference_fact_coverage": {
+          "success": 30,
+          "total": 30,
+          "value": 1.0,
+          "wilson_95": [
+            0.8864866068260312,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 110,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 0
+        }
+      }
+    },
+    "multi_step": {
+      "adaptive_day7": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 45,
+          "total": 45,
+          "value": 1.0,
+          "wilson_95": [
+            0.9213484012671117,
+            1
+          ]
+        },
+        "evidence_recall": {
+          "success": 45,
+          "total": 45,
+          "value": 1.0,
+          "wilson_95": [
+            0.9213484012671117,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "reference_fact_coverage": {
+          "success": 60,
+          "total": 60,
+          "value": 1.0,
+          "wilson_95": [
+            0.93982814785791,
+            0.9999999999999998
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 45,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 75
+        }
+      },
+      "adaptive_day8": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 45,
+          "total": 45,
+          "value": 1.0,
+          "wilson_95": [
+            0.9213484012671117,
+            1
+          ]
+        },
+        "evidence_recall": {
+          "success": 45,
+          "total": 45,
+          "value": 1.0,
+          "wilson_95": [
+            0.9213484012671117,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "reference_fact_coverage": {
+          "success": 60,
+          "total": 60,
+          "value": 1.0,
+          "wilson_95": [
+            0.93982814785791,
+            0.9999999999999998
+          ]
+        },
+        "reminders": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 45,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 90
+        }
+      },
+      "adaptive_day8_no_reminder": {
+        "cases": 15,
+        "completion": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "early_stops": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "evidence_precision": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "evidence_recall": {
+          "success": 15,
+          "total": 45,
+          "value": 0.3333333333333333,
+          "wilson_95": [
+            0.21358874934330035,
+            0.47929511690099585
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "late_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "reference_fact_coverage": {
+          "success": 0,
+          "total": 60,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.06017185214208986
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 15,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 30
+        }
+      },
+      "fixed_summary": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 45,
+          "total": 120,
+          "value": 0.375,
+          "wilson_95": [
+            0.29352429786446804,
+            0.4642304937402079
+          ]
+        },
+        "evidence_recall": {
+          "success": 45,
+          "total": 45,
+          "value": 1.0,
+          "wilson_95": [
+            0.9213484012671117,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 8,
+          "total": 15,
+          "value": 0.5333333333333333,
+          "wilson_95": [
+            0.30116980025498397,
+            0.7519046463426261
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 1
+        },
+        "order": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "reference_fact_coverage": {
+          "success": 60,
+          "total": 60,
+          "value": 1.0,
+          "wilson_95": [
+            0.93982814785791,
+            0.9999999999999998
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 120,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 15
+        }
+      },
+      "sql_template": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 45,
+          "total": 120,
+          "value": 0.375,
+          "wilson_95": [
+            0.29352429786446804,
+            0.4642304937402079
+          ]
+        },
+        "evidence_recall": {
+          "success": 45,
+          "total": 45,
+          "value": 1.0,
+          "wilson_95": [
+            0.9213484012671117,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 8,
+          "total": 15,
+          "value": 0.5333333333333333,
+          "wilson_95": [
+            0.30116980025498397,
+            0.7519046463426261
+          ]
+        },
+        "load_counts": {
+          "no_model": 15
+        },
+        "median_ms": {
+          "no_model": 0
+        },
+        "order": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "reference_fact_coverage": {
+          "success": 60,
+          "total": 60,
+          "value": 1.0,
+          "wilson_95": [
+            0.93982814785791,
+            0.9999999999999998
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 120,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 0
+        }
+      }
+    },
+    "recipients": {
+      "adaptive_day7": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 40,
+          "total": 40,
+          "value": 1.0,
+          "wilson_95": [
+            0.9123783988027135,
+            1
+          ]
+        },
+        "evidence_recall": {
+          "success": 40,
+          "total": 40,
+          "value": 1.0,
+          "wilson_95": [
+            0.9123783988027135,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "reference_fact_coverage": {
+          "success": 25,
+          "total": 25,
+          "value": 1.0,
+          "wilson_95": [
+            0.8668077490609515,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 40,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 70
+        }
+      },
+      "adaptive_day8": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224672001371107,
+            0.9999999999999999
+          ]
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 40,
+          "total": 40,
+          "value": 1.0,
+          "wilson_95": [
+            0.9123783988027135,
+            1
+          ]
+        },
+        "evidence_recall": {
+          "success": 40,
+          "total": 40,
+          "value": 1.0,
+          "wilson_95": [
+            0.9123783988027135,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "reference_fact_coverage": {
+          "success": 25,
+          "total": 25,
+          "value": 1.0,
+          "wilson_95": [
+            0.8668077490609515,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 40,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 70
+        }
+      },
+      "adaptive_day8_no_reminder": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 10,
+          "total": 10,
+          "value": 1.0,
+          "wilson_95": [
+            0.7224672001371107,
+            0.9999999999999999
+          ]
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 40,
+          "total": 40,
+          "value": 1.0,
+          "wilson_95": [
+            0.9123783988027135,
+            1
+          ]
+        },
+        "evidence_recall": {
+          "success": 40,
+          "total": 40,
+          "value": 1.0,
+          "wilson_95": [
+            0.9123783988027135,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "reference_fact_coverage": {
+          "success": 25,
+          "total": 25,
+          "value": 1.0,
+          "wilson_95": [
+            0.8668077490609515,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 40,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 70
+        }
+      },
+      "fixed_summary": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 40,
+          "total": 110,
+          "value": 0.36363636363636365,
+          "wilson_95": [
+            0.27975228932289853,
+            0.45672332939478255
+          ]
+        },
+        "evidence_recall": {
+          "success": 40,
+          "total": 40,
+          "value": 1.0,
+          "wilson_95": [
+            0.9123783988027135,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "load_counts": {
+          "scripted": 15
+        },
+        "median_ms": {
+          "scripted": 0
+        },
+        "order": {
+          "success": 10,
+          "total": 15,
+          "value": 0.6666666666666666,
+          "wilson_95": [
+            0.41713547738519763,
+            0.8482367556028527
+          ]
+        },
+        "reference_fact_coverage": {
+          "success": 25,
+          "total": 25,
+          "value": 1.0,
+          "wilson_95": [
+            0.8668077490609515,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 110,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 15
+        }
+      },
+      "sql_template": {
+        "cases": 15,
+        "completion": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "discovery": {
+          "success": 0,
+          "total": 0,
+          "value": null,
+          "wilson_95": null
+        },
+        "early_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "evidence_precision": {
+          "success": 40,
+          "total": 110,
+          "value": 0.36363636363636365,
+          "wilson_95": [
+            0.27975228932289853,
+            0.45672332939478255
+          ]
+        },
+        "evidence_recall": {
+          "success": 40,
+          "total": 40,
+          "value": 1.0,
+          "wilson_95": [
+            0.9123783988027135,
+            1
+          ]
+        },
+        "grounded_check_rate": {
+          "success": 15,
+          "total": 15,
+          "value": 1.0,
+          "wilson_95": [
+            0.7961166989641515,
+            1
+          ]
+        },
+        "late_stops": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "load_counts": {
+          "no_model": 15
+        },
+        "median_ms": {
+          "no_model": 0
+        },
+        "order": {
+          "success": 10,
+          "total": 15,
+          "value": 0.6666666666666666,
+          "wilson_95": [
+            0.41713547738519763,
+            0.8482367556028527
+          ]
+        },
+        "reference_fact_coverage": {
+          "success": 25,
+          "total": 25,
+          "value": 1.0,
+          "wilson_95": [
+            0.8668077490609515,
+            0.9999999999999999
+          ]
+        },
+        "reminders": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "retries": {
+          "success": 0,
+          "total": 15,
+          "value": 0.0,
+          "wilson_95": [
+            0,
+            0.20388330103584862
+          ]
+        },
+        "totals": {
+          "calls": 110,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "rejected": 0,
+          "requests_not_executed": 0,
+          "turns": 0
+        }
+      }
+    }
+  },
+  "configuration": {
+    "client": "scripted",
+    "conditions": {
+      "adaptive_day7": [
+        "adaptive_agent",
+        "day7-v2",
+        true
+      ],
+      "adaptive_day8": [
+        "adaptive_agent",
+        "day8-v1",
+        true
+      ],
+      "adaptive_day8_no_reminder": [
+        "adaptive_agent",
+        "day8-v1",
+        false
+      ],
+      "fixed_summary": [
+        "fixed_summary",
+        "day7-v2",
+        true
+      ],
+      "sql_template": [
+        "sql_template",
+        "day7-v2",
+        true
+      ]
+    },
+    "manifest_sha256": "f4496a2124f52a02874cc4e090678e18fbec348ee0198784ba1863c8a1b7d468",
+    "model": null,
+    "model_digest": null,
+    "seed": 20261211,
+    "synthetic": true
+  }
+}

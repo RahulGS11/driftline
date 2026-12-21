@@ -1,0 +1,3003 @@
+{
+  "held_out": {
+    "all": {
+      "v1": {
+        "R1": {
+          "false_positive_rate": {
+            "success": 45,
+            "total": 45,
+            "value": 1.0,
+            "wilson_95": [
+              0.9213484012671117,
+              1
+            ]
+          },
+          "fn": 1,
+          "fp": 45,
+          "precision": {
+            "success": 44,
+            "total": 89,
+            "value": 0.4943820224719101,
+            "wilson_95": [
+              0.3929145023562317,
+              0.596314447590243
+            ]
+          },
+          "recall": {
+            "success": 44,
+            "total": 45,
+            "value": 0.9777777777777777,
+            "wilson_95": [
+              0.8843331823158513,
+              0.9960664011171667
+            ]
+          },
+          "tn": 0,
+          "tp": 44
+        },
+        "R2": {
+          "false_positive_rate": {
+            "success": 27,
+            "total": 45,
+            "value": 0.6,
+            "wilson_95": [
+              0.45451854590351387,
+              0.7297511343499083
+            ]
+          },
+          "fn": 29,
+          "fp": 27,
+          "precision": {
+            "success": 16,
+            "total": 43,
+            "value": 0.37209302325581395,
+            "wilson_95": [
+              0.2437633900965057,
+              0.5214019084031153
+            ]
+          },
+          "recall": {
+            "success": 16,
+            "total": 45,
+            "value": 0.35555555555555557,
+            "wilson_95": [
+              0.23219082604215877,
+              0.5016418580362313
+            ]
+          },
+          "tn": 18,
+          "tp": 16
+        },
+        "R3": {
+          "false_positive_rate": {
+            "success": 17,
+            "total": 45,
+            "value": 0.37777777777777777,
+            "wilson_95": [
+              0.2510808467213792,
+              0.5237006551911046
+            ]
+          },
+          "fn": 35,
+          "fp": 17,
+          "precision": {
+            "success": 10,
+            "total": 27,
+            "value": 0.37037037037037035,
+            "wilson_95": [
+              0.21532512960965597,
+              0.5577076558789761
+            ]
+          },
+          "recall": {
+            "success": 10,
+            "total": 45,
+            "value": 0.2222222222222222,
+            "wilson_95": [
+              0.12544685532626396,
+              0.36269292174756296
+            ]
+          },
+          "tn": 28,
+          "tp": 10
+        },
+        "combined": {
+          "false_positive_rate": {
+            "success": 45,
+            "total": 45,
+            "value": 1.0,
+            "wilson_95": [
+              0.9213484012671117,
+              1
+            ]
+          },
+          "fn": 1,
+          "fp": 45,
+          "precision": {
+            "success": 44,
+            "total": 89,
+            "value": 0.4943820224719101,
+            "wilson_95": [
+              0.3929145023562317,
+              0.596314447590243
+            ]
+          },
+          "recall": {
+            "success": 44,
+            "total": 45,
+            "value": 0.9777777777777777,
+            "wilson_95": [
+              0.8843331823158513,
+              0.9960664011171667
+            ]
+          },
+          "tn": 0,
+          "tp": 44
+        }
+      },
+      "v2": {
+        "R1": {
+          "false_positive_rate": {
+            "success": 35,
+            "total": 45,
+            "value": 0.7777777777777778,
+            "wilson_95": [
+              0.6373070782524372,
+              0.8745531446737361
+            ]
+          },
+          "fn": 15,
+          "fp": 35,
+          "precision": {
+            "success": 30,
+            "total": 65,
+            "value": 0.46153846153846156,
+            "wilson_95": [
+              0.34590334122804217,
+              0.5814660073352547
+            ]
+          },
+          "recall": {
+            "success": 30,
+            "total": 45,
+            "value": 0.6666666666666666,
+            "wilson_95": [
+              0.5207048830990042,
+              0.7864112506566996
+            ]
+          },
+          "tn": 10,
+          "tp": 30
+        },
+        "R2": {
+          "false_positive_rate": {
+            "success": 27,
+            "total": 45,
+            "value": 0.6,
+            "wilson_95": [
+              0.45451854590351387,
+              0.7297511343499083
+            ]
+          },
+          "fn": 30,
+          "fp": 27,
+          "precision": {
+            "success": 15,
+            "total": 42,
+            "value": 0.35714285714285715,
+            "wilson_95": [
+              0.22989188315618772,
+              0.5083363428054419
+            ]
+          },
+          "recall": {
+            "success": 15,
+            "total": 45,
+            "value": 0.3333333333333333,
+            "wilson_95": [
+              0.21358874934330035,
+              0.47929511690099585
+            ]
+          },
+          "tn": 18,
+          "tp": 15
+        },
+        "R3": {
+          "false_positive_rate": {
+            "success": 16,
+            "total": 45,
+            "value": 0.35555555555555557,
+            "wilson_95": [
+              0.23219082604215877,
+              0.5016418580362313
+            ]
+          },
+          "fn": 34,
+          "fp": 16,
+          "precision": {
+            "success": 11,
+            "total": 27,
+            "value": 0.4074074074074074,
+            "wilson_95": [
+              0.24514757074395555,
+              0.592732990319353
+            ]
+          },
+          "recall": {
+            "success": 11,
+            "total": 45,
+            "value": 0.24444444444444444,
+            "wilson_95": [
+              0.1423547943377172,
+              0.3867338005702035
+            ]
+          },
+          "tn": 29,
+          "tp": 11
+        },
+        "combined": {
+          "false_positive_rate": {
+            "success": 43,
+            "total": 45,
+            "value": 0.9555555555555556,
+            "wilson_95": [
+              0.8517248923056439,
+              0.9877258732932802
+            ]
+          },
+          "fn": 5,
+          "fp": 43,
+          "precision": {
+            "success": 40,
+            "total": 83,
+            "value": 0.4819277108433735,
+            "wilson_95": [
+              0.3776318592215551,
+              0.5878224290787573
+            ]
+          },
+          "recall": {
+            "success": 40,
+            "total": 45,
+            "value": 0.8888888888888888,
+            "wilson_95": [
+              0.7650090300423141,
+              0.9515952820543282
+            ]
+          },
+          "tn": 2,
+          "tp": 40
+        }
+      }
+    },
+    "fan_in_fixture": {
+      "v1": {
+        "R1": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 0,
+          "fp": 0,
+          "precision": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "recall": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "tn": 0,
+          "tp": 15
+        },
+        "R2": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 0,
+          "fp": 0,
+          "precision": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "recall": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "tn": 0,
+          "tp": 15
+        },
+        "R3": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 14,
+          "fp": 0,
+          "precision": {
+            "success": 1,
+            "total": 1,
+            "value": 1.0,
+            "wilson_95": [
+              0.20654931437723745,
+              1
+            ]
+          },
+          "recall": {
+            "success": 1,
+            "total": 15,
+            "value": 0.06666666666666667,
+            "wilson_95": [
+              0.011866895493268553,
+              0.2981652987378003
+            ]
+          },
+          "tn": 0,
+          "tp": 1
+        },
+        "combined": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 0,
+          "fp": 0,
+          "precision": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "recall": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "tn": 0,
+          "tp": 15
+        }
+      },
+      "v2": {
+        "R1": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 7,
+          "fp": 0,
+          "precision": {
+            "success": 8,
+            "total": 8,
+            "value": 1.0,
+            "wilson_95": [
+              0.6755924351161198,
+              1
+            ]
+          },
+          "recall": {
+            "success": 8,
+            "total": 15,
+            "value": 0.5333333333333333,
+            "wilson_95": [
+              0.30116980025498397,
+              0.7519046463426261
+            ]
+          },
+          "tn": 0,
+          "tp": 8
+        },
+        "R2": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 0,
+          "fp": 0,
+          "precision": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "recall": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "tn": 0,
+          "tp": 15
+        },
+        "R3": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 12,
+          "fp": 0,
+          "precision": {
+            "success": 3,
+            "total": 3,
+            "value": 1.0,
+            "wilson_95": [
+              0.4385029682449546,
+              1
+            ]
+          },
+          "recall": {
+            "success": 3,
+            "total": 15,
+            "value": 0.2,
+            "wilson_95": [
+              0.07047549346981563,
+              0.45185448715169363
+            ]
+          },
+          "tn": 0,
+          "tp": 3
+        },
+        "combined": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 0,
+          "fp": 0,
+          "precision": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "recall": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "tn": 0,
+          "tp": 15
+        }
+      }
+    },
+    "marketplace_payouts": {
+      "v1": {
+        "R1": {
+          "false_positive_rate": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "fn": 0,
+          "fp": 15,
+          "precision": {
+            "success": 0,
+            "total": 15,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.20388330103584862
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 0,
+          "tp": 0
+        },
+        "R2": {
+          "false_positive_rate": {
+            "success": 14,
+            "total": 15,
+            "value": 0.9333333333333333,
+            "wilson_95": [
+              0.7018347012621998,
+              0.9881331045067315
+            ]
+          },
+          "fn": 0,
+          "fp": 14,
+          "precision": {
+            "success": 0,
+            "total": 14,
+            "value": 0.0,
+            "wilson_95": [
+              1.3877787807814457e-17,
+              0.2153108027376358
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 1,
+          "tp": 0
+        },
+        "R3": {
+          "false_positive_rate": {
+            "success": 8,
+            "total": 15,
+            "value": 0.5333333333333333,
+            "wilson_95": [
+              0.30116980025498397,
+              0.7519046463426261
+            ]
+          },
+          "fn": 0,
+          "fp": 8,
+          "precision": {
+            "success": 0,
+            "total": 8,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.32440756488388023
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 7,
+          "tp": 0
+        },
+        "combined": {
+          "false_positive_rate": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "fn": 0,
+          "fp": 15,
+          "precision": {
+            "success": 0,
+            "total": 15,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.20388330103584862
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "v2": {
+        "R1": {
+          "false_positive_rate": {
+            "success": 12,
+            "total": 15,
+            "value": 0.8,
+            "wilson_95": [
+              0.5481455128483065,
+              0.9295245065301844
+            ]
+          },
+          "fn": 0,
+          "fp": 12,
+          "precision": {
+            "success": 0,
+            "total": 12,
+            "value": 0.0,
+            "wilson_95": [
+              2.7755575615628914e-17,
+              0.24249400665524085
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 3,
+          "tp": 0
+        },
+        "R2": {
+          "false_positive_rate": {
+            "success": 14,
+            "total": 15,
+            "value": 0.9333333333333333,
+            "wilson_95": [
+              0.7018347012621998,
+              0.9881331045067315
+            ]
+          },
+          "fn": 0,
+          "fp": 14,
+          "precision": {
+            "success": 0,
+            "total": 14,
+            "value": 0.0,
+            "wilson_95": [
+              1.3877787807814457e-17,
+              0.2153108027376358
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 1,
+          "tp": 0
+        },
+        "R3": {
+          "false_positive_rate": {
+            "success": 7,
+            "total": 15,
+            "value": 0.4666666666666667,
+            "wilson_95": [
+              0.24809535365737387,
+              0.698830199745016
+            ]
+          },
+          "fn": 0,
+          "fp": 7,
+          "precision": {
+            "success": 0,
+            "total": 7,
+            "value": 0.0,
+            "wilson_95": [
+              5.551115123125783e-17,
+              0.35433043506668743
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 8,
+          "tp": 0
+        },
+        "combined": {
+          "false_positive_rate": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "fn": 0,
+          "fp": 15,
+          "precision": {
+            "success": 0,
+            "total": 15,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.20388330103584862
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 0,
+          "tp": 0
+        }
+      }
+    },
+    "pass_through_fixture": {
+      "v1": {
+        "R1": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 1,
+          "fp": 0,
+          "precision": {
+            "success": 14,
+            "total": 14,
+            "value": 1.0,
+            "wilson_95": [
+              0.7846891972623643,
+              1
+            ]
+          },
+          "recall": {
+            "success": 14,
+            "total": 15,
+            "value": 0.9333333333333333,
+            "wilson_95": [
+              0.7018347012621998,
+              0.9881331045067315
+            ]
+          },
+          "tn": 0,
+          "tp": 14
+        },
+        "R2": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 14,
+          "fp": 0,
+          "precision": {
+            "success": 1,
+            "total": 1,
+            "value": 1.0,
+            "wilson_95": [
+              0.20654931437723745,
+              1
+            ]
+          },
+          "recall": {
+            "success": 1,
+            "total": 15,
+            "value": 0.06666666666666667,
+            "wilson_95": [
+              0.011866895493268553,
+              0.2981652987378003
+            ]
+          },
+          "tn": 0,
+          "tp": 1
+        },
+        "R3": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 7,
+          "fp": 0,
+          "precision": {
+            "success": 8,
+            "total": 8,
+            "value": 1.0,
+            "wilson_95": [
+              0.6755924351161198,
+              1
+            ]
+          },
+          "recall": {
+            "success": 8,
+            "total": 15,
+            "value": 0.5333333333333333,
+            "wilson_95": [
+              0.30116980025498397,
+              0.7519046463426261
+            ]
+          },
+          "tn": 0,
+          "tp": 8
+        },
+        "combined": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 1,
+          "fp": 0,
+          "precision": {
+            "success": 14,
+            "total": 14,
+            "value": 1.0,
+            "wilson_95": [
+              0.7846891972623643,
+              1
+            ]
+          },
+          "recall": {
+            "success": 14,
+            "total": 15,
+            "value": 0.9333333333333333,
+            "wilson_95": [
+              0.7018347012621998,
+              0.9881331045067315
+            ]
+          },
+          "tn": 0,
+          "tp": 14
+        }
+      },
+      "v2": {
+        "R1": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 6,
+          "fp": 0,
+          "precision": {
+            "success": 9,
+            "total": 9,
+            "value": 1.0,
+            "wilson_95": [
+              0.7008549515804559,
+              1
+            ]
+          },
+          "recall": {
+            "success": 9,
+            "total": 15,
+            "value": 0.6,
+            "wilson_95": [
+              0.357468301206246,
+              0.8017550385865841
+            ]
+          },
+          "tn": 0,
+          "tp": 9
+        },
+        "R2": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 15,
+          "fp": 0,
+          "precision": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "recall": {
+            "success": 0,
+            "total": 15,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.20388330103584862
+            ]
+          },
+          "tn": 0,
+          "tp": 0
+        },
+        "R3": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 9,
+          "fp": 0,
+          "precision": {
+            "success": 6,
+            "total": 6,
+            "value": 1.0,
+            "wilson_95": [
+              0.6096657120978346,
+              1
+            ]
+          },
+          "recall": {
+            "success": 6,
+            "total": 15,
+            "value": 0.4,
+            "wilson_95": [
+              0.1982449614134158,
+              0.6425316987937539
+            ]
+          },
+          "tn": 0,
+          "tp": 6
+        },
+        "combined": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 4,
+          "fp": 0,
+          "precision": {
+            "success": 11,
+            "total": 11,
+            "value": 1.0,
+            "wilson_95": [
+              0.7411670330319684,
+              1
+            ]
+          },
+          "recall": {
+            "success": 11,
+            "total": 15,
+            "value": 0.7333333333333333,
+            "wilson_95": [
+              0.4804956594401943,
+              0.8910254667430761
+            ]
+          },
+          "tn": 0,
+          "tp": 11
+        }
+      }
+    },
+    "payroll": {
+      "v1": {
+        "R1": {
+          "false_positive_rate": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "fn": 0,
+          "fp": 15,
+          "precision": {
+            "success": 0,
+            "total": 15,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.20388330103584862
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 0,
+          "tp": 0
+        },
+        "R2": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 15,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.20388330103584862
+            ]
+          },
+          "fn": 0,
+          "fp": 0,
+          "precision": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 15,
+          "tp": 0
+        },
+        "R3": {
+          "false_positive_rate": {
+            "success": 8,
+            "total": 15,
+            "value": 0.5333333333333333,
+            "wilson_95": [
+              0.30116980025498397,
+              0.7519046463426261
+            ]
+          },
+          "fn": 0,
+          "fp": 8,
+          "precision": {
+            "success": 0,
+            "total": 8,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.32440756488388023
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 7,
+          "tp": 0
+        },
+        "combined": {
+          "false_positive_rate": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "fn": 0,
+          "fp": 15,
+          "precision": {
+            "success": 0,
+            "total": 15,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.20388330103584862
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "v2": {
+        "R1": {
+          "false_positive_rate": {
+            "success": 12,
+            "total": 15,
+            "value": 0.8,
+            "wilson_95": [
+              0.5481455128483065,
+              0.9295245065301844
+            ]
+          },
+          "fn": 0,
+          "fp": 12,
+          "precision": {
+            "success": 0,
+            "total": 12,
+            "value": 0.0,
+            "wilson_95": [
+              2.7755575615628914e-17,
+              0.24249400665524085
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 3,
+          "tp": 0
+        },
+        "R2": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 15,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.20388330103584862
+            ]
+          },
+          "fn": 0,
+          "fp": 0,
+          "precision": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 15,
+          "tp": 0
+        },
+        "R3": {
+          "false_positive_rate": {
+            "success": 7,
+            "total": 15,
+            "value": 0.4666666666666667,
+            "wilson_95": [
+              0.24809535365737387,
+              0.698830199745016
+            ]
+          },
+          "fn": 0,
+          "fp": 7,
+          "precision": {
+            "success": 0,
+            "total": 7,
+            "value": 0.0,
+            "wilson_95": [
+              5.551115123125783e-17,
+              0.35433043506668743
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 8,
+          "tp": 0
+        },
+        "combined": {
+          "false_positive_rate": {
+            "success": 14,
+            "total": 15,
+            "value": 0.9333333333333333,
+            "wilson_95": [
+              0.7018347012621998,
+              0.9881331045067315
+            ]
+          },
+          "fn": 0,
+          "fp": 14,
+          "precision": {
+            "success": 0,
+            "total": 14,
+            "value": 0.0,
+            "wilson_95": [
+              1.3877787807814457e-17,
+              0.2153108027376358
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 1,
+          "tp": 0
+        }
+      }
+    },
+    "seasonal_sales": {
+      "v1": {
+        "R1": {
+          "false_positive_rate": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "fn": 0,
+          "fp": 15,
+          "precision": {
+            "success": 0,
+            "total": 15,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.20388330103584862
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 0,
+          "tp": 0
+        },
+        "R2": {
+          "false_positive_rate": {
+            "success": 13,
+            "total": 15,
+            "value": 0.8666666666666667,
+            "wilson_95": [
+              0.6211801716767764,
+              0.9626387408969346
+            ]
+          },
+          "fn": 0,
+          "fp": 13,
+          "precision": {
+            "success": 0,
+            "total": 13,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.22809537235419838
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 2,
+          "tp": 0
+        },
+        "R3": {
+          "false_positive_rate": {
+            "success": 1,
+            "total": 15,
+            "value": 0.06666666666666667,
+            "wilson_95": [
+              0.011866895493268553,
+              0.2981652987378003
+            ]
+          },
+          "fn": 0,
+          "fp": 1,
+          "precision": {
+            "success": 0,
+            "total": 1,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.7934506856227626
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 14,
+          "tp": 0
+        },
+        "combined": {
+          "false_positive_rate": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "fn": 0,
+          "fp": 15,
+          "precision": {
+            "success": 0,
+            "total": 15,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.20388330103584862
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 0,
+          "tp": 0
+        }
+      },
+      "v2": {
+        "R1": {
+          "false_positive_rate": {
+            "success": 11,
+            "total": 15,
+            "value": 0.7333333333333333,
+            "wilson_95": [
+              0.4804956594401943,
+              0.8910254667430761
+            ]
+          },
+          "fn": 0,
+          "fp": 11,
+          "precision": {
+            "success": 0,
+            "total": 11,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.2588329669680317
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 4,
+          "tp": 0
+        },
+        "R2": {
+          "false_positive_rate": {
+            "success": 13,
+            "total": 15,
+            "value": 0.8666666666666667,
+            "wilson_95": [
+              0.6211801716767764,
+              0.9626387408969346
+            ]
+          },
+          "fn": 0,
+          "fp": 13,
+          "precision": {
+            "success": 0,
+            "total": 13,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.22809537235419838
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 2,
+          "tp": 0
+        },
+        "R3": {
+          "false_positive_rate": {
+            "success": 2,
+            "total": 15,
+            "value": 0.13333333333333333,
+            "wilson_95": [
+              0.03736125910306537,
+              0.37881982832322364
+            ]
+          },
+          "fn": 0,
+          "fp": 2,
+          "precision": {
+            "success": 0,
+            "total": 2,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.6576197724933469
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 13,
+          "tp": 0
+        },
+        "combined": {
+          "false_positive_rate": {
+            "success": 14,
+            "total": 15,
+            "value": 0.9333333333333333,
+            "wilson_95": [
+              0.7018347012621998,
+              0.9881331045067315
+            ]
+          },
+          "fn": 0,
+          "fp": 14,
+          "precision": {
+            "success": 0,
+            "total": 14,
+            "value": 0.0,
+            "wilson_95": [
+              1.3877787807814457e-17,
+              0.2153108027376358
+            ]
+          },
+          "recall": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "tn": 1,
+          "tp": 0
+        }
+      }
+    },
+    "structuring_fixture": {
+      "v1": {
+        "R1": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 0,
+          "fp": 0,
+          "precision": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "recall": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "tn": 0,
+          "tp": 15
+        },
+        "R2": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 15,
+          "fp": 0,
+          "precision": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "recall": {
+            "success": 0,
+            "total": 15,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.20388330103584862
+            ]
+          },
+          "tn": 0,
+          "tp": 0
+        },
+        "R3": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 14,
+          "fp": 0,
+          "precision": {
+            "success": 1,
+            "total": 1,
+            "value": 1.0,
+            "wilson_95": [
+              0.20654931437723745,
+              1
+            ]
+          },
+          "recall": {
+            "success": 1,
+            "total": 15,
+            "value": 0.06666666666666667,
+            "wilson_95": [
+              0.011866895493268553,
+              0.2981652987378003
+            ]
+          },
+          "tn": 0,
+          "tp": 1
+        },
+        "combined": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 0,
+          "fp": 0,
+          "precision": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "recall": {
+            "success": 15,
+            "total": 15,
+            "value": 1.0,
+            "wilson_95": [
+              0.7961166989641515,
+              1
+            ]
+          },
+          "tn": 0,
+          "tp": 15
+        }
+      },
+      "v2": {
+        "R1": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 2,
+          "fp": 0,
+          "precision": {
+            "success": 13,
+            "total": 13,
+            "value": 1.0,
+            "wilson_95": [
+              0.7719046276458016,
+              0.9999999999999999
+            ]
+          },
+          "recall": {
+            "success": 13,
+            "total": 15,
+            "value": 0.8666666666666667,
+            "wilson_95": [
+              0.6211801716767764,
+              0.9626387408969346
+            ]
+          },
+          "tn": 0,
+          "tp": 13
+        },
+        "R2": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 15,
+          "fp": 0,
+          "precision": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "recall": {
+            "success": 0,
+            "total": 15,
+            "value": 0.0,
+            "wilson_95": [
+              0,
+              0.20388330103584862
+            ]
+          },
+          "tn": 0,
+          "tp": 0
+        },
+        "R3": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 13,
+          "fp": 0,
+          "precision": {
+            "success": 2,
+            "total": 2,
+            "value": 1.0,
+            "wilson_95": [
+              0.34238022750665303,
+              1
+            ]
+          },
+          "recall": {
+            "success": 2,
+            "total": 15,
+            "value": 0.13333333333333333,
+            "wilson_95": [
+              0.03736125910306537,
+              0.37881982832322364
+            ]
+          },
+          "tn": 0,
+          "tp": 2
+        },
+        "combined": {
+          "false_positive_rate": {
+            "success": 0,
+            "total": 0,
+            "value": null,
+            "wilson_95": null
+          },
+          "fn": 1,
+          "fp": 0,
+          "precision": {
+            "success": 14,
+            "total": 14,
+            "value": 1.0,
+            "wilson_95": [
+              0.7846891972623643,
+              1
+            ]
+          },
+          "recall": {
+            "success": 14,
+            "total": 15,
+            "value": 0.9333333333333333,
+            "wilson_95": [
+              0.7018347012621998,
+              0.9881331045067315
+            ]
+          },
+          "tn": 0,
+          "tp": 14
+        }
+      }
+    }
+  },
+  "manifest": [
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S100",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S101",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S102",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S103",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S104",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S105",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S106",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S107",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S108",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S109",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S110",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S111",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S112",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S113",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S114",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S115",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S116",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S117",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S118",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S119",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S120",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S121",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S122",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S123",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S124",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S125",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S126",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S127",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S128",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S129",
+      "family": "payroll",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S130",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S131",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S132",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S133",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S134",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S135",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S136",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S137",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S138",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S139",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S140",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S141",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S142",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S143",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S144",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S145",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S146",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S147",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S148",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S149",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S150",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S151",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S152",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S153",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S154",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S155",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S156",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S157",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S158",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S159",
+      "family": "marketplace_payouts",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S160",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S161",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S162",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S163",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S164",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S165",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S166",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S167",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S168",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S169",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S170",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S171",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S172",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S173",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S174",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S175",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S176",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S177",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S178",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S179",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S180",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S181",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S182",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S183",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S184",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S185",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S186",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S187",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S188",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S189",
+      "family": "seasonal_sales",
+      "label": "legitimate",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S190",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S191",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S192",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S193",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S194",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S195",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S196",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S197",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S198",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S199",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S200",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S201",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S202",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S203",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S204",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S205",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S206",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S207",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S208",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S209",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S210",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S211",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S212",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S213",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S214",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S215",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S216",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S217",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S218",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S219",
+      "family": "structuring_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S220",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S221",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S222",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S223",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S224",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S225",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S226",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S227",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S228",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S229",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S230",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S231",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S232",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S233",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S234",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S235",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S236",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S237",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S238",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S239",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S240",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S241",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S242",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S243",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S244",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S245",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S246",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S247",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S248",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S249",
+      "family": "fan_in_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S250",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S251",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S252",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S253",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S254",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S255",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S256",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S257",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S258",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S259",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S260",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S261",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S262",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S263",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S264",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "development"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S265",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S266",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S267",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S268",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S269",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-07T13:00:00+08:00",
+      "episode_id": "S270",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-08T13:00:00+08:00",
+      "episode_id": "S271",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-09T13:00:00+08:00",
+      "episode_id": "S272",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-10T13:00:00+08:00",
+      "episode_id": "S273",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-11T13:00:00+08:00",
+      "episode_id": "S274",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-12T13:00:00+08:00",
+      "episode_id": "S275",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-13T13:00:00+08:00",
+      "episode_id": "S276",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-14T13:00:00+08:00",
+      "episode_id": "S277",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-15T13:00:00+08:00",
+      "episode_id": "S278",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    },
+    {
+      "assessment_at": "2026-11-16T13:00:00+08:00",
+      "episode_id": "S279",
+      "family": "pass_through_fixture",
+      "label": "scripted_suspicious",
+      "split": "held_out"
+    }
+  ],
+  "seed": 20261212,
+  "splits": {
+    "development": 90,
+    "held_out": 90
+  },
+  "synthetic": true
+}

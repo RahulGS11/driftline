@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ttf binary
+*.webp binary
+# Preserve exact bytes used by the archived benchmark checksums.
+evaluation_archive/** -text whitespace=cr-at-eol
+sql/driftline_rules.sql -text whitespace=cr-at-eol
+sql/driftline_batch.sql -text whitespace=cr-at-eol
+examples/Finchmere_Freight.csv -text whitespace=cr-at-eol
+evaluation/results/** linguist-generated=true

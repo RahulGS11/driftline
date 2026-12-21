@@ -1,0 +1,114 @@
+[
+  {
+    "account_id": 494,
+    "action": "reconcile_schedule",
+    "branch": "get_recipient_payment_cadence",
+    "case_id": 1001,
+    "variant": "weekly"
+  },
+  {
+    "account_id": 690,
+    "action": "reconcile_schedule",
+    "branch": "get_recipient_payment_cadence",
+    "case_id": 1002,
+    "variant": "weekly"
+  },
+  {
+    "account_id": 134,
+    "action": "reconcile_schedule",
+    "branch": "get_recipient_payment_cadence",
+    "case_id": 1003,
+    "variant": "weekly"
+  },
+  {
+    "account_id": 557,
+    "action": "reconcile_schedule",
+    "branch": "get_recipient_payment_cadence",
+    "case_id": 1004,
+    "variant": "weekly"
+  },
+  {
+    "account_id": 804,
+    "action": "request_payout_documentation",
+    "branch": "get_recipient_payout_share",
+    "case_id": 1005,
+    "variant": "new_in_covered_window"
+  },
+  {
+    "account_id": 497,
+    "action": "request_payout_documentation",
+    "branch": "get_recipient_payout_share",
+    "case_id": 1006,
+    "variant": "new_in_covered_window"
+  },
+  {
+    "account_id": 881,
+    "action": "request_payout_documentation",
+    "branch": "get_recipient_payout_share",
+    "case_id": 1007,
+    "variant": "new_in_covered_window"
+  },
+  {
+    "account_id": 647,
+    "action": "request_payout_documentation",
+    "branch": "get_recipient_payout_share",
+    "case_id": 1008,
+    "variant": "new_in_covered_window"
+  },
+  {
+    "account_id": 392,
+    "action": "review_prior_payments",
+    "branch": "get_recipient_payment_cadence",
+    "case_id": 1009,
+    "variant": "irregular"
+  },
+  {
+    "account_id": 997,
+    "action": "review_prior_payments",
+    "branch": "get_recipient_payment_cadence",
+    "case_id": 1010,
+    "variant": "irregular"
+  },
+  {
+    "account_id": 368,
+    "action": "review_prior_payments",
+    "branch": "get_recipient_payment_cadence",
+    "case_id": 1011,
+    "variant": "irregular"
+  },
+  {
+    "account_id": 929,
+    "action": "review_prior_payments",
+    "branch": "get_recipient_payment_cadence",
+    "case_id": 1012,
+    "variant": "irregular"
+  },
+  {
+    "account_id": 313,
+    "action": "obtain_history",
+    "branch": null,
+    "case_id": 1013,
+    "variant": "incomplete_history"
+  },
+  {
+    "account_id": 712,
+    "action": "obtain_history",
+    "branch": null,
+    "case_id": 1014,
+    "variant": "incomplete_history"
+  },
+  {
+    "account_id": 508,
+    "action": "obtain_history",
+    "branch": null,
+    "case_id": 1015,
+    "variant": "incomplete_history"
+  },
+  {
+    "account_id": 514,
+    "action": "obtain_history",
+    "branch": null,
+    "case_id": 1016,
+    "variant": "incomplete_history"
+  }
+]

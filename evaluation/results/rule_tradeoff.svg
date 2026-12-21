@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 270" role="img" aria-labelledby="title">
+<title id="title">Development precision and recall by individual rule threshold</title>
+<rect width="590" height="270" fill="#0b1b33"/>
+<text x="15" y="22" fill="#f7f8fa" font-family="sans-serif">Development precision / recall</text>
+<path d="M36 54V204h140" fill="none" stroke="#a5bfff"/>
+<text x="36" y="46" fill="white">R1</text>
+<text x="36" y="224" fill="white" font-size="12">0</text>
+<text x="161" y="224" fill="white" font-size="12">100%</text>
+<circle cx="176.00" cy="141.50" r="4" fill="#5b8cff"><title>R1 (10000, 2): precision 41.7%, recall 100.0%</title></circle>
+<circle cx="148.00" cy="149.45" r="4" fill="#5b8cff"><title>R1 (10000, 3): precision 36.4%, recall 80.0%</title></circle>
+<circle cx="120.00" cy="147.75" r="4" fill="#5b8cff"><title>R1 (10000, 4): precision 37.5%, recall 60.0%</title></circle>
+<circle cx="148.00" cy="137.33" r="4" fill="#5b8cff"><title>R1 (20000, 2): precision 44.4%, recall 80.0%</title></circle>
+<circle cx="148.00" cy="137.33" r="4" fill="#5b8cff"><title>R1 (20000, 3): precision 44.4%, recall 80.0%</title></circle>
+<circle cx="120.00" cy="147.75" r="4" fill="#5b8cff"><title>R1 (20000, 4): precision 37.5%, recall 60.0%</title></circle>
+<circle cx="120.00" cy="139.71" r="4" fill="#5b8cff"><title>R1 (30000, 2): precision 42.9%, recall 60.0%</title></circle>
+<circle cx="120.00" cy="139.71" r="4" fill="#5b8cff"><title>R1 (30000, 3): precision 42.9%, recall 60.0%</title></circle>
+<circle cx="92.00" cy="154.00" r="4" fill="#5b8cff"><title>R1 (30000, 4): precision 33.3%, recall 40.0%</title></circle>
+<circle cx="64.00" cy="166.50" r="4" fill="#5b8cff"><title>R1 (40000, 2): precision 25.0%, recall 20.0%</title></circle>
+<circle cx="64.00" cy="166.50" r="4" fill="#5b8cff"><title>R1 (40000, 3): precision 25.0%, recall 20.0%</title></circle>
+<circle cx="64.00" cy="166.50" r="4" fill="#5b8cff"><title>R1 (40000, 4): precision 25.0%, recall 20.0%</title></circle>
+<path d="M224 54V204h140" fill="none" stroke="#a5bfff"/>
+<text x="224" y="46" fill="white">R2</text>
+<text x="224" y="224" fill="white" font-size="12">0</text>
+<text x="349" y="224" fill="white" font-size="12">100%</text>
+<circle cx="238.00" cy="166.50" r="4" fill="#5b8cff"><title>R2 (10000, 8): precision 25.0%, recall 10.0%</title></circle>
+<circle cx="238.00" cy="54.00" r="4" fill="#5b8cff"><title>R2 (10000, 12): precision 100.0%, recall 10.0%</title></circle>
+<circle cx="238.00" cy="166.50" r="4" fill="#5b8cff"><title>R2 (20000, 8): precision 25.0%, recall 10.0%</title></circle>
+<circle cx="238.00" cy="54.00" r="4" fill="#5b8cff"><title>R2 (20000, 12): precision 100.0%, recall 10.0%</title></circle>
+<circle cx="238.00" cy="166.50" r="4" fill="#5b8cff"><title>R2 (30000, 8): precision 25.0%, recall 10.0%</title></circle>
+<circle cx="238.00" cy="54.00" r="4" fill="#5b8cff"><title>R2 (30000, 12): precision 100.0%, recall 10.0%</title></circle>
+<path d="M412 54V204h140" fill="none" stroke="#a5bfff"/>
+<text x="412" y="46" fill="white">R3</text>
+<text x="412" y="224" fill="white" font-size="12">0</text>
+<text x="537" y="224" fill="white" font-size="12">100%</text>
+<circle cx="412.00" cy="204.00" r="4" fill="#5b8cff"><title>R3 (5000, 60): precision 0.0%, recall 0.0%</title></circle>
+<circle cx="412.00" cy="204.00" r="4" fill="#5b8cff"><title>R3 (5000, 80): precision 0.0%, recall 0.0%</title></circle>
+<circle cx="412.00" cy="204.00" r="4" fill="#5b8cff"><title>R3 (5000, 90): precision 0.0%, recall 0.0%</title></circle>
+<circle cx="412.00" cy="204.00" r="4" fill="#5b8cff"><title>R3 (10000, 60): precision 0.0%, recall 0.0%</title></circle>
+<circle cx="412.00" cy="204.00" r="4" fill="#5b8cff"><title>R3 (10000, 80): precision 0.0%, recall 0.0%</title></circle>
+<circle cx="412.00" cy="204.00" r="4" fill="#5b8cff"><title>R3 (10000, 90): precision 0.0%, recall 0.0%</title></circle>
+<circle cx="412.00" cy="204.00" r="4" fill="#5b8cff"><title>R3 (15000, 60): precision 0.0%, recall 0.0%</title></circle>
+<circle cx="412.00" cy="204.00" r="4" fill="#5b8cff"><title>R3 (15000, 80): precision 0.0%, recall 0.0%</title></circle>
+<circle cx="412.00" cy="204.00" r="4" fill="#5b8cff"><title>R3 (15000, 90): precision 0.0%, recall 0.0%</title></circle>
+<text x="36" y="250" fill="#f7f8fa" font-family="sans-serif" font-size="12">Recall → · Precision ↑ · Undefined points omitted</text>
+</svg>

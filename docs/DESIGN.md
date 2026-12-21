@@ -1,0 +1,14 @@
+# driftline design decisions
+
+> **Archived experiment.** This document covers the earlier case workbench. See the [current monitoring and rule guide](RULE_OPTIMISATION.md) for the browser workspace.
+
+| Decision | Why it is here | Trade-off |
+|---|---|---|
+| Let the model select fact IDs | The tool result owns the actual amounts, timestamps and statuses. A report fails if it cites an unknown ID or omits a mandatory evidence group. | A report can still miss optional facts or suggest a poorly chosen check. |
+| Claim with `FOR UPDATE SKIP LOCKED` | A worker skips a job held by another worker and can make progress on the next one. The claim, draft, tool trace and job link commit together. | The PostgreSQL transaction holds a row lock and a connection during the model call. The tool reads use separate short, read-only transactions. That is acceptable for a local demo with one worker and a bounded call. A production worker would need a committed claim, a lease and idempotent completion. |
+| Keep a committed event-time marker | An older new payment could change windows the app already assessed. The demo accepts repeats by ID and rejects that late insertion. | A live bank feed would need a late-data correction workflow. |
+| Keep the analyst in control | A rule raises a review item and the model proposes a draft. The analyst creates the review and changes the case status. | The analyst still has to interpret the facts and ask for outside context. |
+| Use a local model with bounded tools | The workflow runs on synthetic data and can be tested with the same client interface offline. The model chooses a read-only request, with the case and cutoff controlled by the app. | A local model can repeat itself, stop too early or add latency without improving coverage. The deterministic SQL template is an important baseline. |
+| Keep the composite alert foreign key | An alert must agree with its case on the case ID, customer and Singapore case date. This enforces the grouping in PostgreSQL. | New alert writers must supply the matching customer and event time. |
+| Apply the v2 policy to the existing SQL metrics | The windows and evidence IDs retain their original definitions. A small Python policy can be exercised with both the live database and the offline benchmark. | The benchmark has an independent Python implementation of the SQL windows. It verifies agreement on the archived cohort and workload. The new database integration tests exercise the live writer separately. |
+| Use fixture-backed tool responses for the agent benchmark | Every condition sees the same scoped evidence and the required lookups are committed before the model runs. The benchmark can iterate without coupling agent behavior to database setup. | The fixture benchmark measures orchestration. Its latency includes the model and fixture provider, with little database overhead. |
